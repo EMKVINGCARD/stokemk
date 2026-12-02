@@ -7685,13 +7685,13 @@
       "name": "A28 STD KARŞILIK SATIN CHROME",
       "category_id": "id-4gkyupz3mtk34t8p",
       "unit": "adet",
-      "quantity": 110,
+      "quantity": 111,
       "critical_level": 10,
       "unit_price": 0,
       "location": "",
       "description": "STRIKER PLATE ANSI, STSTEEL",
       "created_at": "2026-09-03T08:29:16.238Z",
-      "updated_at": "2026-12-02T11:39:28.048Z",
+      "updated_at": "2026-12-02T11:43:27.561Z",
       "stock_base_quantity": 114
     },
     {
@@ -18264,13 +18264,14 @@
       "product_code": "458633522",
       "product_name": "A28 STD KARŞILIK SATIN CHROME",
       "type": "out",
-      "quantity": 2,
+      "quantity": 1,
       "target_location": null,
       "reason": null,
       "user_id": "id-27ioxuxcmtk3do6i",
       "user_name": "Eray YURTSEVEN",
       "happened_at": "2026-12-02T11:39:28.047Z",
-      "created_at": "2026-12-02T11:39:28.048Z"
+      "created_at": "2026-12-02T11:39:28.048Z",
+      "updated_at": "2026-12-02T11:43:27.561Z"
     },
     {
       "id": "id-4rwm17mamx623v56",
@@ -29927,6 +29928,21 @@
       "user_name": "Eray YURTSEVEN",
       "created_at": "2026-12-02T11:43:18.714Z",
       "extra": "Önce: 480451422 — A28 STD FRONT SATIN CHROME (2); sonra: 480451422 — A28 STD FRONT SATIN CHROME (1). Eski stok geri alındı, yeni stok uygulandı."
+    },
+    {
+      "id": "id-udi7jubsmx624sw9",
+      "action": "Stok hareketi düzeltildi",
+      "product_id": "id-t6otamg1mtl9keoe",
+      "product_code": "458633522",
+      "product_name": "A28 STD KARŞILIK SATIN CHROME",
+      "type": "out",
+      "quantity": 1,
+      "target_location": null,
+      "reason": null,
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "created_at": "2026-12-02T11:43:27.561Z",
+      "extra": "Önce: 458633522 — A28 STD KARŞILIK SATIN CHROME (2); sonra: 458633522 — A28 STD KARŞILIK SATIN CHROME (1). Eski stok geri alındı, yeni stok uygulandı."
     }
   ],
   "settings": {

@@ -1127,6 +1127,12 @@
       "name": "Radisson Blu Asia",
       "kind": "diger",
       "auto_created": true
+    },
+    {
+      "id": "id-yax17y9vmxd82vhc",
+      "name": "the edition bodrum",
+      "kind": "diger",
+      "auto_created": true
     }
   ],
   "products": [
@@ -4262,7 +4268,7 @@
       "location": "",
       "description": "LOCK CASE ANSI DB ADB 4.5V 28MM 4-SW RH",
       "created_at": "2026-09-03T08:29:16.176Z",
-      "updated_at": "2026-12-07T12:02:36.905Z",
+      "updated_at": "2026-12-07T12:04:18.528Z",
       "stock_base_quantity": 0
     },
     {
@@ -18426,12 +18432,13 @@
       "product_name": "ANSI 28MM 4-SW ADB RH GÖMME",
       "type": "out",
       "quantity": 3,
-      "target_location": "le meridyen bodrum",
+      "target_location": "the edition bodrum",
       "reason": "sipariş",
       "user_id": "id-27ioxuxcmtk3do6i",
       "user_name": "Eray YURTSEVEN",
       "happened_at": "2026-12-07T12:02:36.905Z",
-      "created_at": "2026-12-07T12:02:36.905Z"
+      "created_at": "2026-12-07T12:02:36.905Z",
+      "updated_at": "2026-12-07T12:04:18.528Z"
     },
     {
       "id": "id-lfbioe58mxd80p2h",
@@ -30239,6 +30246,21 @@
       "user_name": "Eray YURTSEVEN",
       "created_at": "2026-12-07T12:02:36.906Z",
       "extra": "Toplu işlem"
+    },
+    {
+      "id": "id-5ch5nyg2mxd82vhc",
+      "action": "Stok hareketi düzeltildi",
+      "product_id": "id-engethttmtl9kemo",
+      "product_code": "4814440B13",
+      "product_name": "ANSI 28MM 4-SW ADB RH GÖMME",
+      "type": "out",
+      "quantity": 3,
+      "target_location": "the edition bodrum",
+      "reason": "sipariş",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "created_at": "2026-12-07T12:04:18.528Z",
+      "extra": "Önce: 4814440B13 — ANSI 28MM 4-SW ADB RH GÖMME (3); sonra: 4814440B13 — ANSI 28MM 4-SW ADB RH GÖMME (3). Eski stok geri alındı, yeni stok uygulandı."
     }
   ],
   "settings": {

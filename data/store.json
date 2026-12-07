@@ -2060,13 +2060,13 @@
       "name": "VINGCARD BLE",
       "category_id": "id-mqy6c8n0mtk34t8n",
       "unit": "adet",
-      "quantity": 22,
+      "quantity": 33,
       "critical_level": 5,
       "unit_price": 0,
       "location": "",
       "description": "",
       "created_at": "2026-09-03T08:29:16.164Z",
-      "updated_at": "2026-09-14T10:45:44.585Z",
+      "updated_at": "2026-12-07T11:58:06.233Z",
       "stock_base_quantity": 22
     },
     {
@@ -18384,6 +18384,20 @@
       "user_name": "Eray YURTSEVEN",
       "happened_at": "2026-12-07T11:56:50.085Z",
       "created_at": "2026-12-07T11:56:50.086Z"
+    },
+    {
+      "id": "id-jvnebqcxmxd7uw7t",
+      "product_id": "id-9evxki91mtl9kemc",
+      "product_code": "4827663D",
+      "product_name": "VINGCARD BLE",
+      "type": "in",
+      "quantity": 11,
+      "target_location": "Ana Depo",
+      "reason": null,
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "happened_at": "2026-12-07T11:58:06.233Z",
+      "created_at": "2026-12-07T11:58:06.233Z"
     }
   ],
   "deleted_movement_ids": [
@@ -30116,6 +30130,21 @@
       "user_id": "id-27ioxuxcmtk3do6i",
       "user_name": "Eray YURTSEVEN",
       "created_at": "2026-12-07T11:56:50.086Z",
+      "extra": null
+    },
+    {
+      "id": "id-hep3dmtxmxd7uw7t",
+      "action": "Stok girişi",
+      "product_id": "id-9evxki91mtl9kemc",
+      "product_code": "4827663D",
+      "product_name": "VINGCARD BLE",
+      "type": "in",
+      "quantity": 11,
+      "target_location": "Ana Depo",
+      "reason": null,
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "created_at": "2026-12-07T11:58:06.233Z",
       "extra": null
     }
   ],

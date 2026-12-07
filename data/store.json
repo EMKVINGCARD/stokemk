@@ -1121,6 +1121,12 @@
       "name": "park 156(deniz atı plus)",
       "kind": "diger",
       "auto_created": true
+    },
+    {
+      "id": "id-rg6fzqqimxd7vnl7",
+      "name": "Radisson Blu Asia",
+      "kind": "diger",
+      "auto_created": true
     }
   ],
   "products": [
@@ -3995,13 +4001,13 @@
       "name": "4.5V PİL KASETİ KABLOLU YENİ TİP",
       "category_id": "id-g0rn6savmtk34t8o",
       "unit": "adet",
-      "quantity": 240,
+      "quantity": 215,
       "critical_level": 20,
       "unit_price": 0,
       "location": "",
       "description": "BATTERY HOLDER 4.5V W/CABLE",
       "created_at": "2026-09-03T08:29:16.174Z",
-      "updated_at": "2026-11-27T13:27:10.584Z",
+      "updated_at": "2026-12-07T11:58:41.707Z",
       "stock_base_quantity": 312
     },
     {
@@ -18398,6 +18404,20 @@
       "user_name": "Eray YURTSEVEN",
       "happened_at": "2026-12-07T11:58:06.233Z",
       "created_at": "2026-12-07T11:58:06.233Z"
+    },
+    {
+      "id": "id-6h2aej4vmxd7vnl7",
+      "product_id": "id-fvfbqrtlmtl9kemm",
+      "product_code": "4825011",
+      "product_name": "4.5V PİL KASETİ KABLOLU YENİ TİP",
+      "type": "out",
+      "quantity": 25,
+      "target_location": "Radisson Blu Asia",
+      "reason": "upgrade",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "happened_at": "2026-12-07T11:58:41.707Z",
+      "created_at": "2026-12-07T11:58:41.707Z"
     }
   ],
   "deleted_movement_ids": [
@@ -30145,6 +30165,21 @@
       "user_id": "id-27ioxuxcmtk3do6i",
       "user_name": "Eray YURTSEVEN",
       "created_at": "2026-12-07T11:58:06.233Z",
+      "extra": null
+    },
+    {
+      "id": "id-mxpani4hmxd7vnl7",
+      "action": "Stok çıkışı",
+      "product_id": "id-fvfbqrtlmtl9kemm",
+      "product_code": "4825011",
+      "product_name": "4.5V PİL KASETİ KABLOLU YENİ TİP",
+      "type": "out",
+      "quantity": 25,
+      "target_location": "Radisson Blu Asia",
+      "reason": "upgrade",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "created_at": "2026-12-07T11:58:41.707Z",
       "extra": null
     }
   ],

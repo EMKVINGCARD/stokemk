@@ -4712,13 +4712,13 @@
       "name": "LCA 6343 SIGNATURE/CLASSIC",
       "category_id": "id-u03sm9tymtk34t8o",
       "unit": "adet",
-      "quantity": 29,
+      "quantity": 28,
       "critical_level": 10,
       "unit_price": 0,
       "location": "",
       "description": "EOL",
       "created_at": "2026-09-03T08:29:16.180Z",
-      "updated_at": "2026-11-26T07:46:25.819Z",
+      "updated_at": "2026-12-08T06:50:09.783Z",
       "stock_base_quantity": 26
     },
     {
@@ -18523,6 +18523,20 @@
       "user_name": "Eray YURTSEVEN",
       "happened_at": "2026-12-08T06:49:59.719Z",
       "created_at": "2026-12-08T06:49:59.719Z"
+    },
+    {
+      "id": "id-uipt0i3imxecaqd3",
+      "product_id": "id-7x6timiwmtl9kems",
+      "product_code": "EOL",
+      "product_name": "LCA 6343 SIGNATURE/CLASSIC",
+      "type": "out",
+      "quantity": 1,
+      "target_location": null,
+      "reason": "sheraton adana",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "happened_at": "2026-12-08T06:50:09.783Z",
+      "created_at": "2026-12-08T06:50:09.783Z"
     }
   ],
   "deleted_movement_ids": [
@@ -30405,6 +30419,21 @@
       "user_id": "id-27ioxuxcmtk3do6i",
       "user_name": "Eray YURTSEVEN",
       "created_at": "2026-12-08T06:49:59.719Z",
+      "extra": null
+    },
+    {
+      "id": "id-9gomdnlcmxecaqd3",
+      "action": "Stok çıkışı",
+      "product_id": "id-7x6timiwmtl9kems",
+      "product_code": "EOL",
+      "product_name": "LCA 6343 SIGNATURE/CLASSIC",
+      "type": "out",
+      "quantity": 1,
+      "target_location": null,
+      "reason": "sheraton adana",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "created_at": "2026-12-08T06:50:09.783Z",
       "extra": null
     }
   ],

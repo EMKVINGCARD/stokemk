@@ -1133,6 +1133,12 @@
       "name": "the edition bodrum",
       "kind": "diger",
       "auto_created": true
+    },
+    {
+      "id": "id-898oax9gmxee69j7",
+      "name": "y otel",
+      "kind": "diger",
+      "auto_created": true
     }
   ],
   "products": [
@@ -4832,13 +4838,13 @@
       "name": "SIGNATURE LCU KAPAK",
       "category_id": "id-0n4eyff9mtk34t8o",
       "unit": "adet",
-      "quantity": 57,
+      "quantity": 17,
       "critical_level": 10,
       "unit_price": 0,
       "location": "",
       "description": "FRONT COVER SIGNATURE 3G RFID STANDARD BLACK",
       "created_at": "2026-09-03T08:29:16.180Z",
-      "updated_at": "2026-11-19T06:52:37.134Z",
+      "updated_at": "2026-12-08T07:42:40.579Z",
       "stock_base_quantity": 73
     },
     {
@@ -18551,6 +18557,20 @@
       "user_name": "Eray YURTSEVEN",
       "happened_at": "2026-12-08T06:50:23.383Z",
       "created_at": "2026-12-08T06:50:23.383Z"
+    },
+    {
+      "id": "id-xdsm2vh4mxee69j7",
+      "product_id": "id-vrte8du9mtl9kems",
+      "product_code": "4823798",
+      "product_name": "SIGNATURE LCU KAPAK",
+      "type": "out",
+      "quantity": 40,
+      "target_location": "y otel",
+      "reason": "sipariş",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "happened_at": "2026-12-08T07:42:40.579Z",
+      "created_at": "2026-12-08T07:42:40.579Z"
     }
   ],
   "deleted_movement_ids": [
@@ -30463,6 +30483,21 @@
       "user_id": "id-27ioxuxcmtk3do6i",
       "user_name": "Eray YURTSEVEN",
       "created_at": "2026-12-08T06:50:23.383Z",
+      "extra": null
+    },
+    {
+      "id": "id-pj3eug5amxee69j7",
+      "action": "Stok çıkışı",
+      "product_id": "id-vrte8du9mtl9kems",
+      "product_code": "4823798",
+      "product_name": "SIGNATURE LCU KAPAK",
+      "type": "out",
+      "quantity": 40,
+      "target_location": "y otel",
+      "reason": "sipariş",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "created_at": "2026-12-08T07:42:40.579Z",
       "extra": null
     }
   ],

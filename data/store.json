@@ -2513,13 +2513,13 @@
       "name": "RFID USB KİLİT PROGRAMLAMA KABLO SETİ",
       "category_id": "id-fmh7hoscmtk34t8n",
       "unit": "adet",
-      "quantity": 3,
+      "quantity": 2,
       "critical_level": 5,
       "unit_price": 0,
       "location": "",
       "description": "CABLE RJ12 TO USB ADAPTER VE SERVICE CABLE RJ12 FOR 3/4G RFID LCU & E-CYLINDER",
       "created_at": "2026-09-03T08:29:16.167Z",
-      "updated_at": "2026-11-25T11:03:51.036Z",
+      "updated_at": "2026-12-08T09:04:57.445Z",
       "stock_base_quantity": 27
     },
     {
@@ -18585,6 +18585,20 @@
       "user_name": "Eray YURTSEVEN",
       "happened_at": "2026-12-08T09:04:28.697Z",
       "created_at": "2026-12-08T09:04:28.698Z"
+    },
+    {
+      "id": "id-5ovvc09emxeh42ud",
+      "product_id": "id-de0o30vlmtl9kemf",
+      "product_code": "686001061  686001050",
+      "product_name": "RFID USB KİLİT PROGRAMLAMA KABLO SETİ",
+      "type": "out",
+      "quantity": 1,
+      "target_location": null,
+      "reason": "akaretler",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "happened_at": "2026-12-08T09:04:57.445Z",
+      "created_at": "2026-12-08T09:04:57.445Z"
     }
   ],
   "deleted_movement_ids": [
@@ -30527,6 +30541,21 @@
       "user_id": "id-27ioxuxcmtk3do6i",
       "user_name": "Eray YURTSEVEN",
       "created_at": "2026-12-08T09:04:28.698Z",
+      "extra": null
+    },
+    {
+      "id": "id-7x2oqvfwmxeh42ud",
+      "action": "Stok çıkışı",
+      "product_id": "id-de0o30vlmtl9kemf",
+      "product_code": "686001061  686001050",
+      "product_name": "RFID USB KİLİT PROGRAMLAMA KABLO SETİ",
+      "type": "out",
+      "quantity": 1,
+      "target_location": null,
+      "reason": "akaretler",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "created_at": "2026-12-08T09:04:57.445Z",
       "extra": null
     }
   ],

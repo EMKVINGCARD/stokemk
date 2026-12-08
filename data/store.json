@@ -3428,13 +3428,13 @@
       "name": "RFID ENCODER UPDATER",
       "category_id": "id-y66x0cekmtk34t8n",
       "unit": "adet",
-      "quantity": 2,
+      "quantity": 1,
       "critical_level": 2,
       "unit_price": 0,
       "location": "",
       "description": "RFID ENCODER & UPDATER COMPLETE",
       "created_at": "2026-09-03T08:29:16.169Z",
-      "updated_at": "2026-12-07T08:46:55.927Z",
+      "updated_at": "2026-12-08T09:04:28.698Z",
       "stock_base_quantity": 4
     },
     {
@@ -18571,6 +18571,20 @@
       "user_name": "Eray YURTSEVEN",
       "happened_at": "2026-12-08T07:42:40.579Z",
       "created_at": "2026-12-08T07:42:40.579Z"
+    },
+    {
+      "id": "id-fggyb5vrmxeh3gnt",
+      "product_id": "id-wnfnugxlmtl9kemh",
+      "product_code": "681001030",
+      "product_name": "RFID ENCODER UPDATER",
+      "type": "out",
+      "quantity": 1,
+      "target_location": null,
+      "reason": "divan akaretler",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "happened_at": "2026-12-08T09:04:28.697Z",
+      "created_at": "2026-12-08T09:04:28.698Z"
     }
   ],
   "deleted_movement_ids": [
@@ -30498,6 +30512,21 @@
       "user_id": "id-27ioxuxcmtk3do6i",
       "user_name": "Eray YURTSEVEN",
       "created_at": "2026-12-08T07:42:40.579Z",
+      "extra": null
+    },
+    {
+      "id": "id-3cgmtacjmxeh3gnu",
+      "action": "Stok çıkışı",
+      "product_id": "id-wnfnugxlmtl9kemh",
+      "product_code": "681001030",
+      "product_name": "RFID ENCODER UPDATER",
+      "type": "out",
+      "quantity": 1,
+      "target_location": null,
+      "reason": "divan akaretler",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "created_at": "2026-12-08T09:04:28.698Z",
       "extra": null
     }
   ],

@@ -4847,13 +4847,13 @@
       "name": "SIGNATURE MARRIOTT LCU KAPAK",
       "category_id": "id-0n4eyff9mtk34t8o",
       "unit": "adet",
-      "quantity": 62,
+      "quantity": 53,
       "critical_level": 10,
       "unit_price": 0,
       "location": "",
       "description": "SIG FRONT COVER BLACK FOR MARRIOTT",
       "created_at": "2026-09-03T08:29:16.180Z",
-      "updated_at": "2026-11-19T06:52:25.803Z",
+      "updated_at": "2026-12-08T06:49:34.105Z",
       "stock_base_quantity": 66
     },
     {
@@ -18495,6 +18495,20 @@
       "user_name": "Eray YURTSEVEN",
       "happened_at": "2026-12-08T06:49:23.022Z",
       "created_at": "2026-12-08T06:49:23.022Z"
+    },
+    {
+      "id": "id-ab9w7f8bmxec9yu1",
+      "product_id": "id-ux8fepz6mtl9kems",
+      "product_code": "P000591071-001-402",
+      "product_name": "SIGNATURE MARRIOTT LCU KAPAK",
+      "type": "out",
+      "quantity": 9,
+      "target_location": null,
+      "reason": "sheraton adana",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "happened_at": "2026-12-08T06:49:34.105Z",
+      "created_at": "2026-12-08T06:49:34.105Z"
     }
   ],
   "deleted_movement_ids": [
@@ -30347,6 +30361,21 @@
       "user_id": "id-27ioxuxcmtk3do6i",
       "user_name": "Eray YURTSEVEN",
       "created_at": "2026-12-08T06:49:23.022Z",
+      "extra": null
+    },
+    {
+      "id": "id-r3ies3fmmxec9yu1",
+      "action": "Stok çıkışı",
+      "product_id": "id-ux8fepz6mtl9kems",
+      "product_code": "P000591071-001-402",
+      "product_name": "SIGNATURE MARRIOTT LCU KAPAK",
+      "type": "out",
+      "quantity": 9,
+      "target_location": null,
+      "reason": "sheraton adana",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "created_at": "2026-12-08T06:49:34.105Z",
       "extra": null
     }
   ],

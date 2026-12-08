@@ -4262,13 +4262,13 @@
       "name": "ANSI 28MM 4-SW ADB RH GÖMME",
       "category_id": "id-8jyqdzv1mtk34t8o",
       "unit": "adet",
-      "quantity": 11,
+      "quantity": 8,
       "critical_level": 5,
       "unit_price": 0,
       "location": "",
       "description": "LOCK CASE ANSI DB ADB 4.5V 28MM 4-SW RH",
       "created_at": "2026-09-03T08:29:16.176Z",
-      "updated_at": "2026-12-07T12:04:18.528Z",
+      "updated_at": "2026-12-08T06:49:12.959Z",
       "stock_base_quantity": 0
     },
     {
@@ -18467,6 +18467,20 @@
       "user_name": "Eray YURTSEVEN",
       "happened_at": "2026-12-08T06:49:01.654Z",
       "created_at": "2026-12-08T06:49:01.655Z"
+    },
+    {
+      "id": "id-qzci42axmxec9iin",
+      "product_id": "id-engethttmtl9kemo",
+      "product_code": "4814440B13",
+      "product_name": "ANSI 28MM 4-SW ADB RH GÖMME",
+      "type": "out",
+      "quantity": 3,
+      "target_location": null,
+      "reason": "sheraton adana",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "happened_at": "2026-12-08T06:49:12.959Z",
+      "created_at": "2026-12-08T06:49:12.959Z"
     }
   ],
   "deleted_movement_ids": [
@@ -30289,6 +30303,21 @@
       "user_id": "id-27ioxuxcmtk3do6i",
       "user_name": "Eray YURTSEVEN",
       "created_at": "2026-12-08T06:49:01.655Z",
+      "extra": null
+    },
+    {
+      "id": "id-2k7ozd7gmxec9iin",
+      "action": "Stok çıkışı",
+      "product_id": "id-engethttmtl9kemo",
+      "product_code": "4814440B13",
+      "product_name": "ANSI 28MM 4-SW ADB RH GÖMME",
+      "type": "out",
+      "quantity": 3,
+      "target_location": null,
+      "reason": "sheraton adana",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "created_at": "2026-12-08T06:49:12.959Z",
       "extra": null
     }
   ],

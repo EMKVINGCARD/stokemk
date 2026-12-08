@@ -4007,13 +4007,13 @@
       "name": "4.5V PİL KASETİ KABLOLU YENİ TİP",
       "category_id": "id-g0rn6savmtk34t8o",
       "unit": "adet",
-      "quantity": 215,
+      "quantity": 195,
       "critical_level": 20,
       "unit_price": 0,
       "location": "",
       "description": "BATTERY HOLDER 4.5V W/CABLE",
       "created_at": "2026-09-03T08:29:16.174Z",
-      "updated_at": "2026-12-07T11:58:41.707Z",
+      "updated_at": "2026-12-08T06:50:23.383Z",
       "stock_base_quantity": 312
     },
     {
@@ -18537,6 +18537,20 @@
       "user_name": "Eray YURTSEVEN",
       "happened_at": "2026-12-08T06:50:09.783Z",
       "created_at": "2026-12-08T06:50:09.783Z"
+    },
+    {
+      "id": "id-hbfos5qamxecb0uv",
+      "product_id": "id-fvfbqrtlmtl9kemm",
+      "product_code": "4825011",
+      "product_name": "4.5V PİL KASETİ KABLOLU YENİ TİP",
+      "type": "out",
+      "quantity": 20,
+      "target_location": null,
+      "reason": "sheraton adana",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "happened_at": "2026-12-08T06:50:23.383Z",
+      "created_at": "2026-12-08T06:50:23.383Z"
     }
   ],
   "deleted_movement_ids": [
@@ -30434,6 +30448,21 @@
       "user_id": "id-27ioxuxcmtk3do6i",
       "user_name": "Eray YURTSEVEN",
       "created_at": "2026-12-08T06:50:09.783Z",
+      "extra": null
+    },
+    {
+      "id": "id-9njvfk86mxecb0uv",
+      "action": "Stok çıkışı",
+      "product_id": "id-fvfbqrtlmtl9kemm",
+      "product_code": "4825011",
+      "product_name": "4.5V PİL KASETİ KABLOLU YENİ TİP",
+      "type": "out",
+      "quantity": 20,
+      "target_location": null,
+      "reason": "sheraton adana",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "created_at": "2026-12-08T06:50:23.383Z",
       "extra": null
     }
   ],

@@ -1163,13 +1163,13 @@
       "name": "4K MAD2 MASTER KART",
       "category_id": "id-fzyrvbu6mtk34t8m",
       "unit": "adet",
-      "quantity": 2667,
+      "quantity": 2467,
       "critical_level": 2000,
       "unit_price": 0,
       "location": "",
       "description": "RFID KEYCARD MIFARE CLASSIC 4K WHITE",
       "created_at": "2026-09-03T08:29:16.163Z",
-      "updated_at": "2026-11-24T06:46:57.564Z",
+      "updated_at": "2026-12-09T08:07:31.967Z",
       "stock_base_quantity": 2002
     },
     {
@@ -18599,6 +18599,20 @@
       "user_name": "Eray YURTSEVEN",
       "happened_at": "2026-12-08T09:04:57.445Z",
       "created_at": "2026-12-08T09:04:57.445Z"
+    },
+    {
+      "id": "id-ijy20eq6mxfui2yn",
+      "product_id": "id-vp6u11jwmtl9kemb",
+      "product_code": "4814101",
+      "product_name": "4K MAD2 MASTER KART",
+      "type": "out",
+      "quantity": 200,
+      "target_location": null,
+      "reason": "the marmara taksim",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "happened_at": "2026-12-09T08:07:31.967Z",
+      "created_at": "2026-12-09T08:07:31.967Z"
     }
   ],
   "deleted_movement_ids": [
@@ -30556,6 +30570,21 @@
       "user_id": "id-27ioxuxcmtk3do6i",
       "user_name": "Eray YURTSEVEN",
       "created_at": "2026-12-08T09:04:57.445Z",
+      "extra": null
+    },
+    {
+      "id": "id-4t2xxltvmxfui2yn",
+      "action": "Stok çıkışı",
+      "product_id": "id-vp6u11jwmtl9kemb",
+      "product_code": "4814101",
+      "product_name": "4K MAD2 MASTER KART",
+      "type": "out",
+      "quantity": 200,
+      "target_location": null,
+      "reason": "the marmara taksim",
+      "user_id": "id-27ioxuxcmtk3do6i",
+      "user_name": "Eray YURTSEVEN",
+      "created_at": "2026-12-09T08:07:31.967Z",
       "extra": null
     }
   ],

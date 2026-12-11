@@ -2069,13 +2069,13 @@
       "name": "HILTON BLE BOARD",
       "category_id": "id-mqy6c8n0mtk34t8n",
       "unit": "adet",
-      "quantity": 47,
+      "quantity": 48,
       "critical_level": 10,
       "unit_price": 0,
       "location": "",
       "description": "BLE BOARD FOR HILTON, PCBA 7010",
       "created_at": "2026-09-03T08:29:16.164Z",
-      "updated_at": "2026-09-08T06:42:44.407Z",
+      "updated_at": "2026-12-11T06:56:17.785Z",
       "stock_base_quantity": 47
     },
     {
@@ -18717,6 +18717,20 @@
       "user_name": "Ali ÖZEN",
       "happened_at": "2026-12-11T06:55:11.380Z",
       "created_at": "2026-12-11T06:55:11.380Z"
+    },
+    {
+      "id": "id-kgor9l8dmximu6bd",
+      "product_id": "id-p1lck0bymtl9kemc",
+      "product_code": "P000882082-001-001",
+      "product_name": "HILTON BLE BOARD",
+      "type": "in",
+      "quantity": 1,
+      "target_location": "Ana Depo",
+      "reason": null,
+      "user_id": "id-umv29fzpmtk3a4nj",
+      "user_name": "Ali ÖZEN",
+      "happened_at": "2026-12-11T06:56:17.785Z",
+      "created_at": "2026-12-11T06:56:17.785Z"
     }
   ],
   "deleted_movement_ids": [
@@ -30794,6 +30808,21 @@
       "user_id": "id-umv29fzpmtk3a4nj",
       "user_name": "Ali ÖZEN",
       "created_at": "2026-12-11T06:55:11.380Z",
+      "extra": null
+    },
+    {
+      "id": "id-pw12287fmximu6bd",
+      "action": "Stok girişi",
+      "product_id": "id-p1lck0bymtl9kemc",
+      "product_code": "P000882082-001-001",
+      "product_name": "HILTON BLE BOARD",
+      "type": "in",
+      "quantity": 1,
+      "target_location": "Ana Depo",
+      "reason": null,
+      "user_id": "id-umv29fzpmtk3a4nj",
+      "user_name": "Ali ÖZEN",
+      "created_at": "2026-12-11T06:56:17.785Z",
       "extra": null
     }
   ],

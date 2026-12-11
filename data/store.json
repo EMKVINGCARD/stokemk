@@ -6926,7 +6926,7 @@
       "location": "",
       "description": "HANDLE ON OUTSIDE ROSE SIGNATURE PVD SATCHROME FU.ANSI  / HANDLE ON INSIDE ROSE SIGNATURE PVD SATCHROME FU.ANSI",
       "created_at": "2026-09-03T08:29:16.214Z",
-      "updated_at": "2026-12-11T12:20:46.911Z",
+      "updated_at": "2026-12-11T12:24:08.153Z",
       "stock_base_quantity": 6
     },
     {
@@ -18802,11 +18802,12 @@
       "type": "out",
       "quantity": 1,
       "target_location": "tersane istanbul zone 10 residence",
-      "reason": "1 adet dış kol ve ship black tit. dış kol gitmiştir. ",
+      "reason": "1 adet dış kol ve ship black tit. dış kol gitmiştir. geri alınmak şartı ile.",
       "user_id": "id-umv29fzpmtk3a4nj",
       "user_name": "Ali ÖZEN",
       "happened_at": "2026-12-11T12:20:46.911Z",
-      "created_at": "2026-12-11T12:20:46.911Z"
+      "created_at": "2026-12-11T12:20:46.911Z",
+      "updated_at": "2026-12-11T12:24:08.153Z"
     }
   ],
   "deleted_movement_ids": [
@@ -31026,6 +31027,21 @@
       "user_name": "Ali ÖZEN",
       "created_at": "2026-12-11T12:20:46.911Z",
       "extra": null
+    },
+    {
+      "id": "id-7x8wxncfmxiyjs2h",
+      "action": "Stok hareketi düzeltildi",
+      "product_id": "id-2s9b4059mtl9kenq",
+      "product_code": "481633361AD / 481633561AD",
+      "product_name": "FUNCTIONAL ANSI SATIN CHROME SET",
+      "type": "out",
+      "quantity": 1,
+      "target_location": "tersane istanbul zone 10 residence",
+      "reason": "1 adet dış kol ve ship black tit. dış kol gitmiştir. geri alınmak şartı ile.",
+      "user_id": "id-umv29fzpmtk3a4nj",
+      "user_name": "Ali ÖZEN",
+      "created_at": "2026-12-11T12:24:08.153Z",
+      "extra": "Önce: 481633361AD / 481633561AD — FUNCTIONAL ANSI SATIN CHROME SET (1); sonra: 481633361AD / 481633561AD — FUNCTIONAL ANSI SATIN CHROME SET (1). Eski stok geri alındı, yeni stok uygulandı."
     }
   ],
   "settings": {

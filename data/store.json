@@ -1145,6 +1145,12 @@
       "name": "ÇIRAĞAN PALACE KEMPINSKI",
       "kind": "diger",
       "auto_created": true
+    },
+    {
+      "id": "id-byrj53p9mxiyc2m4",
+      "name": "tersane istanbul zone 10 residence",
+      "kind": "diger",
+      "auto_created": true
     }
   ],
   "products": [
@@ -6914,13 +6920,13 @@
       "name": "FUNCTIONAL ANSI SATIN CHROME SET",
       "category_id": "id-iros97w4mtk34t8o",
       "unit": "adet",
-      "quantity": 5,
+      "quantity": 6,
       "critical_level": 1,
       "unit_price": 0,
       "location": "",
       "description": "HANDLE ON OUTSIDE ROSE SIGNATURE PVD SATCHROME FU.ANSI  / HANDLE ON INSIDE ROSE SIGNATURE PVD SATCHROME FU.ANSI",
       "created_at": "2026-09-03T08:29:16.214Z",
-      "updated_at": "2026-11-25T07:52:23.313Z",
+      "updated_at": "2026-12-11T12:18:08.572Z",
       "stock_base_quantity": 6
     },
     {
@@ -18787,6 +18793,20 @@
       "user_name": "Ali ÖZEN",
       "happened_at": "2026-12-11T11:39:15.394Z",
       "created_at": "2026-12-11T11:39:15.394Z"
+    },
+    {
+      "id": "id-am6papkmmxiyc2m4",
+      "product_id": "id-2s9b4059mtl9kenq",
+      "product_code": "481633361AD / 481633561AD",
+      "product_name": "FUNCTIONAL ANSI SATIN CHROME SET",
+      "type": "in",
+      "quantity": 1,
+      "target_location": "tersane istanbul zone 10 residence",
+      "reason": "sadece dış kol gitmiştir. efe hazırladı",
+      "user_id": "id-umv29fzpmtk3a4nj",
+      "user_name": "Ali ÖZEN",
+      "happened_at": "2026-12-11T12:18:08.572Z",
+      "created_at": "2026-12-11T12:18:08.572Z"
     }
   ],
   "deleted_movement_ids": [
@@ -30959,6 +30979,21 @@
       "user_id": "id-umv29fzpmtk3a4nj",
       "user_name": "Ali ÖZEN",
       "created_at": "2026-12-11T11:39:15.394Z",
+      "extra": null
+    },
+    {
+      "id": "id-d8pyek00mxiyc2m4",
+      "action": "Stok girişi",
+      "product_id": "id-2s9b4059mtl9kenq",
+      "product_code": "481633361AD / 481633561AD",
+      "product_name": "FUNCTIONAL ANSI SATIN CHROME SET",
+      "type": "in",
+      "quantity": 1,
+      "target_location": "tersane istanbul zone 10 residence",
+      "reason": "sadece dış kol gitmiştir. efe hazırladı",
+      "user_id": "id-umv29fzpmtk3a4nj",
+      "user_name": "Ali ÖZEN",
+      "created_at": "2026-12-11T12:18:08.572Z",
       "extra": null
     }
   ],

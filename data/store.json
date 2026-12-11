@@ -9015,6 +9015,20 @@
       "description": "",
       "created_at": "2026-12-11T07:25:47.935Z",
       "updated_at": "2026-12-11T07:25:47.935Z"
+    },
+    {
+      "id": "id-qcy3h16qmxio0lqc",
+      "code": "demo blok",
+      "name": "ansi 28 alfa kilit satin chrome demo blok üzerinde",
+      "category_id": "id-1y2ody6umtl7q19i",
+      "unit": "adet",
+      "quantity": 1,
+      "critical_level": 0,
+      "unit_price": 0,
+      "location": "",
+      "description": "",
+      "created_at": "2026-12-11T07:29:17.316Z",
+      "updated_at": "2026-12-11T07:29:17.316Z"
     }
   ],
   "movements": [
@@ -22665,6 +22679,31 @@
       "user_id": "id-umv29fzpmtk3a4nj",
       "user_name": "Ali ÖZEN",
       "created_at": "2026-12-11T07:25:47.935Z"
+    },
+    {
+      "id": "id-44fu0ppbmxio0lqc",
+      "action": "Ürün eklendi",
+      "product_id": "id-qcy3h16qmxio0lqc",
+      "product_code": "demo blok",
+      "product_name": "ansi 28 alfa kilit satin chrome demo blok üzerinde",
+      "before": null,
+      "after": {
+        "id": "id-qcy3h16qmxio0lqc",
+        "code": "demo blok",
+        "name": "ansi 28 alfa kilit satin chrome demo blok üzerinde",
+        "category_id": "id-1y2ody6umtl7q19i",
+        "unit": "adet",
+        "quantity": 1,
+        "critical_level": 0,
+        "unit_price": 0,
+        "location": "",
+        "description": "",
+        "created_at": "2026-12-11T07:29:17.316Z",
+        "updated_at": "2026-12-11T07:29:17.316Z"
+      },
+      "user_id": "id-umv29fzpmtk3a4nj",
+      "user_name": "Ali ÖZEN",
+      "created_at": "2026-12-11T07:29:17.316Z"
     }
   ],
   "movement_audit": [

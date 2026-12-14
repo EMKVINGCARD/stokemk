@@ -7592,13 +7592,13 @@
       "name": "DB BUTONU COMPOZIT SATIN CHROME",
       "category_id": "id-eadpwn6umtk34t8p",
       "unit": "adet",
-      "quantity": 27,
+      "quantity": 22,
       "critical_level": 2,
       "unit_price": 0,
       "location": "",
       "description": "ESCUTCHEON THUMBTURN SIGNATURE SATCHROME PLASTIC END 2 ADET ÇİZİK",
       "created_at": "2026-09-03T08:29:16.238Z",
-      "updated_at": "2026-11-18T10:53:00.852Z",
+      "updated_at": "2026-12-14T11:26:42.079Z",
       "stock_base_quantity": 9
     },
     {
@@ -18932,6 +18932,20 @@
       "user_name": "Yunus Emre Özen",
       "happened_at": "2026-12-14T11:25:27.351Z",
       "created_at": "2026-12-14T11:25:27.351Z"
+    },
+    {
+      "id": "id-gquxcfq2mxn6th27",
+      "product_id": "id-xdqvtlwcmtl9keoe",
+      "product_code": "481865961",
+      "product_name": "DB BUTONU COMPOZIT SATIN CHROME",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "happened_at": "2026-12-14T11:26:42.079Z",
+      "created_at": "2026-12-14T11:26:42.079Z"
     }
   ],
   "deleted_movement_ids": [
@@ -31285,6 +31299,21 @@
       "user_id": "id-lh6qn0u7mtk3iswv",
       "user_name": "Yunus Emre Özen",
       "created_at": "2026-12-14T11:25:27.351Z",
+      "extra": null
+    },
+    {
+      "id": "id-dgs8k7p5mxn6th27",
+      "action": "Stok çıkışı",
+      "product_id": "id-xdqvtlwcmtl9keoe",
+      "product_code": "481865961",
+      "product_name": "DB BUTONU COMPOZIT SATIN CHROME",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "created_at": "2026-12-14T11:26:42.079Z",
       "extra": null
     }
   ],

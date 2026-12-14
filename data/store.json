@@ -4622,13 +4622,13 @@
       "name": "SIGNATURE 6351 LCU",
       "category_id": "id-1xf61rmxmtk34t8o",
       "unit": "adet",
-      "quantity": 74,
+      "quantity": 69,
       "critical_level": 10,
       "unit_price": 0,
       "location": "",
       "description": "LCU 6351 SIGNATURE RFID BLE ASSY STD BLACK",
       "created_at": "2026-09-03T08:29:16.178Z",
-      "updated_at": "2026-11-19T06:52:13.653Z",
+      "updated_at": "2026-12-14T11:24:05.931Z",
       "stock_base_quantity": 85
     },
     {
@@ -18862,6 +18862,20 @@
       "user_name": "Yunus Emre Özen",
       "happened_at": "2026-12-14T11:23:38.468Z",
       "created_at": "2026-12-14T11:23:38.468Z"
+    },
+    {
+      "id": "id-tltnb6d4mxn6q4kr",
+      "product_id": "id-0zs54nbnmtl9kemq",
+      "product_code": "P001004993-003-001",
+      "product_name": "SIGNATURE 6351 LCU",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "happened_at": "2026-12-14T11:24:05.931Z",
+      "created_at": "2026-12-14T11:24:05.931Z"
     }
   ],
   "deleted_movement_ids": [
@@ -31140,6 +31154,21 @@
       "user_id": "id-lh6qn0u7mtk3iswv",
       "user_name": "Yunus Emre Özen",
       "created_at": "2026-12-14T11:23:38.468Z",
+      "extra": null
+    },
+    {
+      "id": "id-qfpmnltrmxn6q4kr",
+      "action": "Stok çıkışı",
+      "product_id": "id-0zs54nbnmtl9kemq",
+      "product_code": "P001004993-003-001",
+      "product_name": "SIGNATURE 6351 LCU",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "created_at": "2026-12-14T11:24:05.931Z",
       "extra": null
     }
   ],

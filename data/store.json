@@ -4757,13 +4757,13 @@
       "name": "LCA 6344 SIGNATURE/CLASSIC",
       "category_id": "id-u03sm9tymtk34t8o",
       "unit": "adet",
-      "quantity": 189,
+      "quantity": 184,
       "critical_level": 10,
       "unit_price": 0,
       "location": "",
       "description": "LCA 6344 KIT FOR CLASSIC",
       "created_at": "2026-09-03T08:29:16.180Z",
-      "updated_at": "2026-11-27T13:27:10.584Z",
+      "updated_at": "2026-12-14T11:27:34.793Z",
       "stock_base_quantity": 200
     },
     {
@@ -18960,6 +18960,20 @@
       "user_name": "Yunus Emre Özen",
       "happened_at": "2026-12-14T11:27:15.023Z",
       "created_at": "2026-12-14T11:27:15.023Z"
+    },
+    {
+      "id": "id-uo9rewdwmxn6ulqh",
+      "product_id": "id-2y8fpfaamtl9kems",
+      "product_code": "P000755512-001-001",
+      "product_name": "LCA 6344 SIGNATURE/CLASSIC",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "happened_at": "2026-12-14T11:27:34.793Z",
+      "created_at": "2026-12-14T11:27:34.793Z"
     }
   ],
   "deleted_movement_ids": [
@@ -31343,6 +31357,21 @@
       "user_id": "id-lh6qn0u7mtk3iswv",
       "user_name": "Yunus Emre Özen",
       "created_at": "2026-12-14T11:27:15.023Z",
+      "extra": null
+    },
+    {
+      "id": "id-le6b3iugmxn6ulqh",
+      "action": "Stok çıkışı",
+      "product_id": "id-2y8fpfaamtl9kems",
+      "product_code": "P000755512-001-001",
+      "product_name": "LCA 6344 SIGNATURE/CLASSIC",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "created_at": "2026-12-14T11:27:34.793Z",
       "extra": null
     }
   ],

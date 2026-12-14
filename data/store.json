@@ -4292,13 +4292,13 @@
       "name": "ANSI 28MM 4-SW ADB RH GÖMME",
       "category_id": "id-8jyqdzv1mtk34t8o",
       "unit": "adet",
-      "quantity": 8,
+      "quantity": 3,
       "critical_level": 5,
       "unit_price": 0,
       "location": "",
       "description": "LOCK CASE ANSI DB ADB 4.5V 28MM 4-SW RH",
       "created_at": "2026-09-03T08:29:16.176Z",
-      "updated_at": "2026-12-08T06:49:12.959Z",
+      "updated_at": "2026-12-14T11:23:38.468Z",
       "stock_base_quantity": 0
     },
     {
@@ -18848,6 +18848,20 @@
       "user_name": "Yunus Emre Özen",
       "happened_at": "2026-12-14T11:23:12.407Z",
       "created_at": "2026-12-14T11:23:12.415Z"
+    },
+    {
+      "id": "id-0j5fj3ghmxn6pjdw",
+      "product_id": "id-engethttmtl9kemo",
+      "product_code": "4814440B13",
+      "product_name": "ANSI 28MM 4-SW ADB RH GÖMME",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "happened_at": "2026-12-14T11:23:38.468Z",
+      "created_at": "2026-12-14T11:23:38.468Z"
     }
   ],
   "deleted_movement_ids": [
@@ -31111,6 +31125,21 @@
       "user_id": "id-lh6qn0u7mtk3iswv",
       "user_name": "Yunus Emre Özen",
       "created_at": "2026-12-14T11:23:12.415Z",
+      "extra": null
+    },
+    {
+      "id": "id-iom4dlqomxn6pjdw",
+      "action": "Stok çıkışı",
+      "product_id": "id-engethttmtl9kemo",
+      "product_code": "4814440B13",
+      "product_name": "ANSI 28MM 4-SW ADB RH GÖMME",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "created_at": "2026-12-14T11:23:38.468Z",
       "extra": null
     }
   ],

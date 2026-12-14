@@ -1157,6 +1157,12 @@
       "name": "riva nişantaşı",
       "kind": "diger",
       "auto_created": true
+    },
+    {
+      "id": "id-ub9j93gvmxn6oz9y",
+      "name": "marriot hotel şişli",
+      "kind": "diger",
+      "auto_created": true
     }
   ],
   "products": [
@@ -6791,13 +6797,13 @@
       "name": "STRAIGHT SATIN CHROME SET",
       "category_id": "id-iros97w4mtk34t8o",
       "unit": "adet",
-      "quantity": 78,
+      "quantity": 73,
       "critical_level": 10,
       "unit_price": 0,
       "location": "",
       "description": "HANDLE ON OUTSIDE ROSE SIGNATURE SATCHROME STRAIGHT / HANDLE ON INSIDE ROSE SIGNATURE SATCHROME STRAIGHT",
       "created_at": "2026-09-03T08:29:16.212Z",
-      "updated_at": "2026-12-02T11:43:01.552Z",
+      "updated_at": "2026-12-14T11:23:12.415Z",
       "stock_base_quantity": 83
     },
     {
@@ -18828,6 +18834,20 @@
       "user_name": "Ali ÖZEN",
       "happened_at": "2026-12-14T09:14:58.537Z",
       "created_at": "2026-12-14T09:14:58.538Z"
+    },
+    {
+      "id": "id-yt494kazmxn6oz9y",
+      "product_id": "id-x2fmf5v0mtl9keno",
+      "product_code": "481633361AC / 481633561AC",
+      "product_name": "STRAIGHT SATIN CHROME SET",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "happened_at": "2026-12-14T11:23:12.407Z",
+      "created_at": "2026-12-14T11:23:12.415Z"
     }
   ],
   "deleted_movement_ids": [
@@ -31076,6 +31096,21 @@
       "user_id": "id-umv29fzpmtk3a4nj",
       "user_name": "Ali ÖZEN",
       "created_at": "2026-12-14T09:14:58.538Z",
+      "extra": null
+    },
+    {
+      "id": "id-pjgyoxefmxn6oza7",
+      "action": "Stok çıkışı",
+      "product_id": "id-x2fmf5v0mtl9keno",
+      "product_code": "481633361AC / 481633561AC",
+      "product_name": "STRAIGHT SATIN CHROME SET",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "created_at": "2026-12-14T11:23:12.415Z",
       "extra": null
     }
   ],

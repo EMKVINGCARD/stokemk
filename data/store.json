@@ -8222,13 +8222,13 @@
       "name": "ADB A28 FRONT SATIN CHROME",
       "category_id": "id-5qf81eivmtk34t8p",
       "unit": "adet",
-      "quantity": 16,
+      "quantity": 11,
       "critical_level": 1,
       "unit_price": 0,
       "location": "",
       "description": "LOCK FRONT ANSI ADB 28MM STSTEEL",
       "created_at": "2026-09-03T08:29:16.240Z",
-      "updated_at": "2026-11-27T13:27:10.584Z",
+      "updated_at": "2026-12-14T11:24:36.214Z",
       "stock_base_quantity": 0
     },
     {
@@ -18876,6 +18876,20 @@
       "user_name": "Yunus Emre Özen",
       "happened_at": "2026-12-14T11:24:05.931Z",
       "created_at": "2026-12-14T11:24:05.931Z"
+    },
+    {
+      "id": "id-m35hfcmcmxn6qrxw",
+      "product_id": "id-ltmhe585mtl9keog",
+      "product_code": "481514322",
+      "product_name": "ADB A28 FRONT SATIN CHROME",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "happened_at": "2026-12-14T11:24:36.214Z",
+      "created_at": "2026-12-14T11:24:36.214Z"
     }
   ],
   "deleted_movement_ids": [
@@ -31169,6 +31183,21 @@
       "user_id": "id-lh6qn0u7mtk3iswv",
       "user_name": "Yunus Emre Özen",
       "created_at": "2026-12-14T11:24:05.931Z",
+      "extra": null
+    },
+    {
+      "id": "id-ba29a54umxn6qrxy",
+      "action": "Stok çıkışı",
+      "product_id": "id-ltmhe585mtl9keog",
+      "product_code": "481514322",
+      "product_name": "ADB A28 FRONT SATIN CHROME",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "created_at": "2026-12-14T11:24:36.214Z",
       "extra": null
     }
   ],

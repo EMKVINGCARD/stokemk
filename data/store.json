@@ -8867,13 +8867,13 @@
       "name": "SIGNATURE COMPOZİT PİL KAPAĞI",
       "category_id": "id-lhu1c58ymtk34t8o",
       "unit": "adet",
-      "quantity": 85,
+      "quantity": 80,
       "critical_level": 2,
       "unit_price": 0,
       "location": "",
       "description": "Signature online battery cover kit, Black",
       "created_at": "2026-09-14T10:54:22.736Z",
-      "updated_at": "2026-11-18T10:53:19.551Z",
+      "updated_at": "2026-12-14T11:28:36.986Z",
       "stock_base_quantity": 100
     },
     {
@@ -18974,6 +18974,20 @@
       "user_name": "Yunus Emre Özen",
       "happened_at": "2026-12-14T11:27:34.793Z",
       "created_at": "2026-12-14T11:27:34.793Z"
+    },
+    {
+      "id": "id-2y59qpzmmxn6vxq2",
+      "product_id": "id-xmca4smvmu14ldzk",
+      "product_code": "5000002",
+      "product_name": "SIGNATURE COMPOZİT PİL KAPAĞI",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "happened_at": "2026-12-14T11:28:36.986Z",
+      "created_at": "2026-12-14T11:28:36.986Z"
     }
   ],
   "deleted_movement_ids": [
@@ -31372,6 +31386,21 @@
       "user_id": "id-lh6qn0u7mtk3iswv",
       "user_name": "Yunus Emre Özen",
       "created_at": "2026-12-14T11:27:34.793Z",
+      "extra": null
+    },
+    {
+      "id": "id-x0flben6mxn6vxq2",
+      "action": "Stok çıkışı",
+      "product_id": "id-xmca4smvmu14ldzk",
+      "product_code": "5000002",
+      "product_name": "SIGNATURE COMPOZİT PİL KAPAĞI",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "created_at": "2026-12-14T11:28:36.986Z",
       "extra": null
     }
   ],

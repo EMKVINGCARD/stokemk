@@ -1151,6 +1151,12 @@
       "name": "tersane istanbul zone 10 residence",
       "kind": "diger",
       "auto_created": true
+    },
+    {
+      "id": "id-9fy9f0hxmxn242nd",
+      "name": "riva nişantaşı",
+      "kind": "diger",
+      "auto_created": true
     }
   ],
   "products": [
@@ -1295,13 +1301,13 @@
       "name": "RFID VOSTIO GUEST KART BEYAZ",
       "category_id": "id-fzyrvbu6mtk34t8m",
       "unit": "adet",
-      "quantity": 2750,
+      "quantity": 2600,
       "critical_level": 1000,
       "unit_price": 0,
       "location": "",
       "description": "VOSTIO RFID KEYCARD MIFARE UL EV1 128B WHITE",
       "created_at": "2026-09-03T08:29:16.163Z",
-      "updated_at": "2026-12-11T11:39:15.394Z",
+      "updated_at": "2026-12-14T09:14:58.538Z",
       "stock_base_quantity": 1250
     },
     {
@@ -18808,6 +18814,20 @@
       "happened_at": "2026-12-11T12:20:46.911Z",
       "created_at": "2026-12-11T12:20:46.911Z",
       "updated_at": "2026-12-11T12:24:08.153Z"
+    },
+    {
+      "id": "id-0190shm8mxn242nd",
+      "product_id": "id-0ykya8g2mtl9kemb",
+      "product_code": "4828167",
+      "product_name": "RFID VOSTIO GUEST KART BEYAZ",
+      "type": "out",
+      "quantity": 150,
+      "target_location": "riva nişantaşı",
+      "reason": "sipariş",
+      "user_id": "id-umv29fzpmtk3a4nj",
+      "user_name": "Ali ÖZEN",
+      "happened_at": "2026-12-14T09:14:58.537Z",
+      "created_at": "2026-12-14T09:14:58.538Z"
     }
   ],
   "deleted_movement_ids": [
@@ -31042,6 +31062,21 @@
       "user_name": "Ali ÖZEN",
       "created_at": "2026-12-11T12:24:08.153Z",
       "extra": "Önce: 481633361AD / 481633561AD — FUNCTIONAL ANSI SATIN CHROME SET (1); sonra: 481633361AD / 481633561AD — FUNCTIONAL ANSI SATIN CHROME SET (1). Eski stok geri alındı, yeni stok uygulandı."
+    },
+    {
+      "id": "id-8lf9cpu0mxn242ne",
+      "action": "Stok çıkışı",
+      "product_id": "id-0ykya8g2mtl9kemb",
+      "product_code": "4828167",
+      "product_name": "RFID VOSTIO GUEST KART BEYAZ",
+      "type": "out",
+      "quantity": 150,
+      "target_location": "riva nişantaşı",
+      "reason": "sipariş",
+      "user_id": "id-umv29fzpmtk3a4nj",
+      "user_name": "Ali ÖZEN",
+      "created_at": "2026-12-14T09:14:58.538Z",
+      "extra": null
     }
   ],
   "settings": {

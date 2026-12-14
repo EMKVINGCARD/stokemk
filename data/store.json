@@ -7997,13 +7997,13 @@
       "name": "ADB A28 KARŞILIK RH SATIN CHROME",
       "category_id": "id-61g0m64bmtk34t8p",
       "unit": "adet",
-      "quantity": 26,
+      "quantity": 21,
       "critical_level": 1,
       "unit_price": 0,
       "location": "",
       "description": "STRIKE ANSI ADB, RIGHT STSTEEL",
       "created_at": "2026-09-03T08:29:16.240Z",
-      "updated_at": "2026-11-27T13:27:10.584Z",
+      "updated_at": "2026-12-14T11:24:54.362Z",
       "stock_base_quantity": 14
     },
     {
@@ -18890,6 +18890,20 @@
       "user_name": "Yunus Emre Özen",
       "happened_at": "2026-12-14T11:24:36.214Z",
       "created_at": "2026-12-14T11:24:36.214Z"
+    },
+    {
+      "id": "id-aubu080bmxn6r5y2",
+      "product_id": "id-pinnw1hsmtl9keog",
+      "product_code": "P001010191-002-222",
+      "product_name": "ADB A28 KARŞILIK RH SATIN CHROME",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "happened_at": "2026-12-14T11:24:54.362Z",
+      "created_at": "2026-12-14T11:24:54.362Z"
     }
   ],
   "deleted_movement_ids": [
@@ -31198,6 +31212,21 @@
       "user_id": "id-lh6qn0u7mtk3iswv",
       "user_name": "Yunus Emre Özen",
       "created_at": "2026-12-14T11:24:36.214Z",
+      "extra": null
+    },
+    {
+      "id": "id-mnu8kiqcmxn6r5y2",
+      "action": "Stok çıkışı",
+      "product_id": "id-pinnw1hsmtl9keog",
+      "product_code": "P001010191-002-222",
+      "product_name": "ADB A28 KARŞILIK RH SATIN CHROME",
+      "type": "out",
+      "quantity": 5,
+      "target_location": "marriot hotel şişli",
+      "reason": "sipariş",
+      "user_id": "id-lh6qn0u7mtk3iswv",
+      "user_name": "Yunus Emre Özen",
+      "created_at": "2026-12-14T11:24:54.362Z",
       "extra": null
     }
   ],

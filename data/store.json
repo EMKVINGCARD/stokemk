@@ -3788,13 +3788,13 @@
       "name": "16 Lİ SİGORTA KUTUSU",
       "category_id": "id-yb9e13sumtsewvh0",
       "unit": "adet",
-      "quantity": 5,
+      "quantity": 4,
       "critical_level": 2,
       "unit_price": 0,
       "location": "",
       "description": "",
       "created_at": "2026-09-03T08:29:16.169Z",
-      "updated_at": "2026-11-27T06:45:00.726Z",
+      "updated_at": "2026-12-29T11:29:18.082Z",
       "stock_base_quantity": 4
     },
     {
@@ -25208,6 +25208,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:29:11.134Z"
+    },
+    {
+      "id": "id-fc7b6gmpmy8milfm",
+      "action": "Ürün güncellendi",
+      "product_id": "id-b5mcogz8mtl9kemh",
+      "product_code": "DIŞARIDAN TEDARİK EDİYORUZ",
+      "product_name": "16 Lİ SİGORTA KUTUSU",
+      "before": {
+        "id": "id-b5mcogz8mtl9kemh",
+        "code": "DIŞARIDAN TEDARİK EDİYORUZ",
+        "name": "16 Lİ SİGORTA KUTUSU",
+        "category_id": "id-yb9e13sumtsewvh0",
+        "unit": "adet",
+        "quantity": 5,
+        "critical_level": 2,
+        "unit_price": 0,
+        "location": "",
+        "description": "",
+        "created_at": "2026-09-03T08:29:16.169Z",
+        "updated_at": "2026-11-27T06:45:00.726Z",
+        "stock_base_quantity": 4
+      },
+      "after": {
+        "id": "id-b5mcogz8mtl9kemh",
+        "code": "DIŞARIDAN TEDARİK EDİYORUZ",
+        "name": "16 Lİ SİGORTA KUTUSU",
+        "category_id": "id-yb9e13sumtsewvh0",
+        "unit": "adet",
+        "quantity": 4,
+        "critical_level": 2,
+        "unit_price": 0,
+        "location": "",
+        "description": "",
+        "created_at": "2026-09-03T08:29:16.169Z",
+        "updated_at": "2026-12-29T11:29:18.082Z",
+        "stock_base_quantity": 4
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:29:18.082Z"
     }
   ],
   "movement_audit": [

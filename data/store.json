@@ -1298,13 +1298,13 @@
       "name": "RFID AES GUEST BEYAZ KART",
       "category_id": "id-fzyrvbu6mtk34t8m",
       "unit": "adet",
-      "quantity": 3080,
+      "quantity": 3040,
       "critical_level": 500,
       "unit_price": 0,
       "location": "",
       "description": "RFID KEYCARD UL AES 144B WHITE",
       "created_at": "2026-09-03T08:29:16.163Z",
-      "updated_at": "2026-11-25T12:13:28.566Z",
+      "updated_at": "2026-12-29T11:06:17.563Z",
       "stock_base_quantity": 790
     },
     {
@@ -23320,6 +23320,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:06:01.460Z"
+    },
+    {
+      "id": "id-cdgqfhb0my8lp07v",
+      "action": "Ürün güncellendi",
+      "product_id": "id-zhmomyrumtl9kemb",
+      "product_code": "P001495832-001-001",
+      "product_name": "RFID AES GUEST BEYAZ KART",
+      "before": {
+        "id": "id-zhmomyrumtl9kemb",
+        "code": "P001495832-001-001",
+        "name": "RFID AES GUEST BEYAZ KART",
+        "category_id": "id-fzyrvbu6mtk34t8m",
+        "unit": "adet",
+        "quantity": 3080,
+        "critical_level": 500,
+        "unit_price": 0,
+        "location": "",
+        "description": "RFID KEYCARD UL AES 144B WHITE",
+        "created_at": "2026-09-03T08:29:16.163Z",
+        "updated_at": "2026-11-25T12:13:28.566Z",
+        "stock_base_quantity": 790
+      },
+      "after": {
+        "id": "id-zhmomyrumtl9kemb",
+        "code": "P001495832-001-001",
+        "name": "RFID AES GUEST BEYAZ KART",
+        "category_id": "id-fzyrvbu6mtk34t8m",
+        "unit": "adet",
+        "quantity": 3040,
+        "critical_level": 500,
+        "unit_price": 0,
+        "location": "",
+        "description": "RFID KEYCARD UL AES 144B WHITE",
+        "created_at": "2026-09-03T08:29:16.163Z",
+        "updated_at": "2026-12-29T11:06:17.563Z",
+        "stock_base_quantity": 790
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:06:17.563Z"
     }
   ],
   "movement_audit": [

@@ -2543,13 +2543,13 @@
       "name": "RFID USB KİLİT PROGRAMLAMA KABLO SETİ",
       "category_id": "id-fmh7hoscmtk34t8n",
       "unit": "adet",
-      "quantity": 1,
+      "quantity": 0,
       "critical_level": 5,
       "unit_price": 0,
       "location": "",
       "description": "CABLE RJ12 TO USB ADAPTER VE SERVICE CABLE RJ12 FOR 3/4G RFID LCU & E-CYLINDER",
       "created_at": "2026-09-03T08:29:16.167Z",
-      "updated_at": "2026-12-24T07:36:31.925Z",
+      "updated_at": "2026-12-29T11:24:00.979Z",
       "stock_base_quantity": 27
     },
     {
@@ -24568,6 +24568,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:23:15.395Z"
+    },
+    {
+      "id": "id-pybsq7svmy8mbsr7",
+      "action": "Ürün güncellendi",
+      "product_id": "id-de0o30vlmtl9kemf",
+      "product_code": "686001061  686001050",
+      "product_name": "RFID USB KİLİT PROGRAMLAMA KABLO SETİ",
+      "before": {
+        "id": "id-de0o30vlmtl9kemf",
+        "code": "686001061  686001050",
+        "name": "RFID USB KİLİT PROGRAMLAMA KABLO SETİ",
+        "category_id": "id-fmh7hoscmtk34t8n",
+        "unit": "adet",
+        "quantity": 1,
+        "critical_level": 5,
+        "unit_price": 0,
+        "location": "",
+        "description": "CABLE RJ12 TO USB ADAPTER VE SERVICE CABLE RJ12 FOR 3/4G RFID LCU & E-CYLINDER",
+        "created_at": "2026-09-03T08:29:16.167Z",
+        "updated_at": "2026-12-24T07:36:31.925Z",
+        "stock_base_quantity": 27
+      },
+      "after": {
+        "id": "id-de0o30vlmtl9kemf",
+        "code": "686001061  686001050",
+        "name": "RFID USB KİLİT PROGRAMLAMA KABLO SETİ",
+        "category_id": "id-fmh7hoscmtk34t8n",
+        "unit": "adet",
+        "quantity": 0,
+        "critical_level": 5,
+        "unit_price": 0,
+        "location": "",
+        "description": "CABLE RJ12 TO USB ADAPTER VE SERVICE CABLE RJ12 FOR 3/4G RFID LCU & E-CYLINDER",
+        "created_at": "2026-09-03T08:29:16.167Z",
+        "updated_at": "2026-12-29T11:24:00.979Z",
+        "stock_base_quantity": 27
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:24:00.979Z"
     }
   ],
   "movement_audit": [

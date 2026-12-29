@@ -1238,13 +1238,13 @@
       "name": "CRYPTO MASTER KART VISION MASTER KART",
       "category_id": "id-fzyrvbu6mtk34t8m",
       "unit": "adet",
-      "quantity": 125,
+      "quantity": 115,
       "critical_level": 100,
       "unit_price": 0,
       "location": "",
       "description": "CRYPTO MASTER KART VISION MASTER KART",
       "created_at": "2026-09-03T08:29:16.163Z",
-      "updated_at": "2026-09-03T09:21:13.539Z",
+      "updated_at": "2026-12-29T11:06:01.460Z",
       "stock_base_quantity": 125
     },
     {
@@ -23280,6 +23280,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:05:53.934Z"
+    },
+    {
+      "id": "id-omybauixmy8lonsk",
+      "action": "Ürün güncellendi",
+      "product_id": "id-fmqs4fc1mtl9kemb",
+      "product_code": "4818597",
+      "product_name": "CRYPTO MASTER KART VISION MASTER KART",
+      "before": {
+        "id": "id-fmqs4fc1mtl9kemb",
+        "code": "4818597",
+        "name": "CRYPTO MASTER KART VISION MASTER KART",
+        "category_id": "id-fzyrvbu6mtk34t8m",
+        "unit": "adet",
+        "quantity": 125,
+        "critical_level": 100,
+        "unit_price": 0,
+        "location": "",
+        "description": "CRYPTO MASTER KART VISION MASTER KART",
+        "created_at": "2026-09-03T08:29:16.163Z",
+        "updated_at": "2026-09-03T09:21:13.539Z",
+        "stock_base_quantity": 125
+      },
+      "after": {
+        "id": "id-fmqs4fc1mtl9kemb",
+        "code": "4818597",
+        "name": "CRYPTO MASTER KART VISION MASTER KART",
+        "category_id": "id-fzyrvbu6mtk34t8m",
+        "unit": "adet",
+        "quantity": 115,
+        "critical_level": 100,
+        "unit_price": 0,
+        "location": "",
+        "description": "CRYPTO MASTER KART VISION MASTER KART",
+        "created_at": "2026-09-03T08:29:16.163Z",
+        "updated_at": "2026-12-29T11:06:01.460Z",
+        "stock_base_quantity": 125
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:06:01.460Z"
     }
   ],
   "movement_audit": [

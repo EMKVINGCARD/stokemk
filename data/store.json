@@ -3563,13 +3563,13 @@
       "name": "VISION RC RELAY BOX",
       "category_id": "id-gjz8r8ckmtk34t8n",
       "unit": "adet",
-      "quantity": 6,
+      "quantity": 8,
       "critical_level": 1,
       "unit_price": 0,
       "location": "",
       "description": "RELAY BOX FOR VISION/2800 REMOTE CONTROLLERS",
       "created_at": "2026-09-03T08:29:16.169Z",
-      "updated_at": "2026-09-08T07:04:59.122Z",
+      "updated_at": "2026-12-29T11:26:25.225Z",
       "stock_base_quantity": 6
     },
     {
@@ -24808,6 +24808,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:26:12.075Z"
+    },
+    {
+      "id": "id-ym7x4ro9my8mew21",
+      "action": "Ürün güncellendi",
+      "product_id": "id-vhx3uwjqmtl9kemh",
+      "product_code": "4821627",
+      "product_name": "VISION RC RELAY BOX",
+      "before": {
+        "id": "id-vhx3uwjqmtl9kemh",
+        "code": "4821627",
+        "name": "VISION RC RELAY BOX",
+        "category_id": "id-gjz8r8ckmtk34t8n",
+        "unit": "adet",
+        "quantity": 6,
+        "critical_level": 1,
+        "unit_price": 0,
+        "location": "",
+        "description": "RELAY BOX FOR VISION/2800 REMOTE CONTROLLERS",
+        "created_at": "2026-09-03T08:29:16.169Z",
+        "updated_at": "2026-09-08T07:04:59.122Z",
+        "stock_base_quantity": 6
+      },
+      "after": {
+        "id": "id-vhx3uwjqmtl9kemh",
+        "code": "4821627",
+        "name": "VISION RC RELAY BOX",
+        "category_id": "id-gjz8r8ckmtk34t8n",
+        "unit": "adet",
+        "quantity": 8,
+        "critical_level": 1,
+        "unit_price": 0,
+        "location": "",
+        "description": "RELAY BOX FOR VISION/2800 REMOTE CONTROLLERS",
+        "created_at": "2026-09-03T08:29:16.169Z",
+        "updated_at": "2026-12-29T11:26:25.225Z",
+        "stock_base_quantity": 6
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:26:25.225Z"
     }
   ],
   "movement_audit": [

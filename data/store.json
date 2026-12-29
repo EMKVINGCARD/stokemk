@@ -8939,7 +8939,8 @@
       "location": "",
       "description": "LOCK CASE ANSI DB 28 LHR ",
       "created_at": "2026-10-15T11:34:51.786Z",
-      "updated_at": "2026-10-15T11:36:14.393Z"
+      "updated_at": "2026-10-15T11:36:14.393Z",
+      "stock_base_quantity": 2
     },
     {
       "id": "id-v09ansv2mv9guqha",
@@ -8953,7 +8954,8 @@
       "location": "",
       "description": "",
       "created_at": "2026-10-15T11:39:25.966Z",
-      "updated_at": "2026-10-15T11:39:25.966Z"
+      "updated_at": "2026-10-15T11:39:25.966Z",
+      "stock_base_quantity": 1
     },
     {
       "id": "id-sdllkk1jmvamwf4m",
@@ -8967,7 +8969,8 @@
       "location": "",
       "description": "6333 LCU CLASSİC ",
       "created_at": "2026-10-16T07:16:28.438Z",
-      "updated_at": "2026-11-23T13:15:32.409Z"
+      "updated_at": "2026-11-23T13:15:32.409Z",
+      "stock_base_quantity": 14
     },
     {
       "id": "id-plr36a1omw3679rj",
@@ -8981,7 +8984,8 @@
       "location": "",
       "description": "ALLURE IR FRAME 2'ŞER ADET FRONT VAR",
       "created_at": "2026-11-05T06:34:20.335Z",
-      "updated_at": "2026-11-05T06:40:42.956Z"
+      "updated_at": "2026-11-05T06:40:42.956Z",
+      "stock_base_quantity": 9
     },
     {
       "id": "id-i8g0wl5umwsykl7j",
@@ -8995,13 +8999,14 @@
       "location": "Ana Depo",
       "description": "",
       "created_at": "2026-11-23T07:42:45.344Z",
-      "updated_at": "2026-11-23T07:42:45.344Z"
+      "updated_at": "2026-11-23T07:42:45.344Z",
+      "stock_base_quantity": 1
     },
     {
       "id": "id-ljzwezdsmwvtq5nf",
       "code": "ABLKI",
       "name": "ANTIK BRASS LIGHTER STRAIGHT İÇ KOL",
-      "category_id": "",
+      "category_id": "id-h8b5ypuvmtk2ydn2",
       "unit": "adet",
       "quantity": 1,
       "critical_level": 0,
@@ -9009,7 +9014,8 @@
       "location": "",
       "description": "",
       "created_at": "2026-11-25T07:50:25.563Z",
-      "updated_at": "2026-11-25T07:50:25.563Z"
+      "updated_at": "2026-11-25T07:50:25.563Z",
+      "stock_base_quantity": 1
     },
     {
       "id": "id-musnfiosmxinw467",
@@ -9023,7 +9029,8 @@
       "location": "",
       "description": "",
       "created_at": "2026-12-11T07:25:47.935Z",
-      "updated_at": "2026-12-11T07:25:47.935Z"
+      "updated_at": "2026-12-11T07:25:47.935Z",
+      "stock_base_quantity": 2
     },
     {
       "id": "id-qcy3h16qmxio0lqc",
@@ -9037,7 +9044,8 @@
       "location": "",
       "description": "",
       "created_at": "2026-12-11T07:29:17.316Z",
-      "updated_at": "2026-12-11T07:29:17.316Z"
+      "updated_at": "2026-12-11T07:29:17.316Z",
+      "stock_base_quantity": 1
     },
     {
       "id": "id-28em5hx0my8lzcs6",
@@ -9051,7 +9059,8 @@
       "location": "",
       "description": "",
       "created_at": "2026-12-29T11:14:20.406Z",
-      "updated_at": "2026-12-29T11:14:20.406Z"
+      "updated_at": "2026-12-29T11:14:20.406Z",
+      "stock_base_quantity": 1
     },
     {
       "id": "id-9frf4u4lmy8m5y6p",
@@ -9065,7 +9074,8 @@
       "location": "",
       "description": "",
       "created_at": "2026-12-29T11:19:28.081Z",
-      "updated_at": "2026-12-29T11:19:28.081Z"
+      "updated_at": "2026-12-29T11:19:28.081Z",
+      "stock_base_quantity": 325
     },
     {
       "id": "id-s60qya72my8m6jml",
@@ -9079,7 +9089,8 @@
       "location": "",
       "description": "",
       "created_at": "2026-12-29T11:19:55.869Z",
-      "updated_at": "2026-12-29T11:19:55.869Z"
+      "updated_at": "2026-12-29T11:19:55.869Z",
+      "stock_base_quantity": 5000
     }
   ],
   "movements": [
@@ -34472,8 +34483,6 @@
     "audit_log": [],
     "movement_audit": [],
     "ignoredLowStock": [
-      "id-r575ewvemtl9kemg",
-      "id-w8um39c0mtl9kemq",
       "id-z3x5tf7imtl9kemb",
       "id-txlavcqlmtl9kemb",
       "id-9e4kw08nmtl9kemb",

@@ -1,0 +1,87 @@
+{
+  "users": [
+    {
+      "id": "id-y15qjxe9my8o00j1",
+      "username": "admin",
+      "password": "$2a$10$hHiYs7et3jnwN656PV5uLuhCSH3ewamA6OH6yNYCANOj7BOzgy8mW",
+      "name": "Yönetici",
+      "role": "admin",
+      "is_active": true,
+      "created_at": "2026-12-29T12:10:50.496Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "id-vaxcp5wcmy8o00lc",
+      "name": "Genel",
+      "color": "#2563EB"
+    }
+  ],
+  "locations": [
+    {
+      "id": "id-fv4mwbgkmy8o00lc",
+      "name": "Ana Depo",
+      "kind": "depo",
+      "auto_created": false
+    }
+  ],
+  "products": [],
+  "movements": [],
+  "deleted_movement_ids": [],
+  "audit_log": [],
+  "movement_audit": [],
+  "settings": {
+    "app_title": "EMK Stok Takip",
+    "primary_color": "#2563EB",
+    "ignoredLowStock": [],
+    "widgets": {
+      "total_products": true,
+      "total_stock_value": true,
+      "low_stock_count": true,
+      "today_movements_count": true,
+      "low_stock_list": true,
+      "recent_additions": true,
+      "valuable_products": true,
+      "category_distribution": true
+    },
+    "menus": {
+      "dashboard": true,
+      "products": true,
+      "movements": true,
+      "reports": true
+    },
+    "cols": {
+      "products": {
+        "code": true,
+        "name": true,
+        "category": true,
+        "quantity": true,
+        "critical": true,
+        "unit_price": true,
+        "total_value": true
+      },
+      "movements": {
+        "date": true,
+        "user": true,
+        "product_code": true,
+        "product_name": true,
+        "type": true,
+        "quantity": true,
+        "location": true,
+        "reason": true
+      },
+      "reports": {
+        "date": true,
+        "user": true,
+        "product_code": true,
+        "product_name": true,
+        "type": true,
+        "quantity": true,
+        "location": true,
+        "reason": true
+      }
+    },
+    "audit_log": [],
+    "movement_audit": []
+  }
+}

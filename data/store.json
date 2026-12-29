@@ -3713,13 +3713,13 @@
       "name": "VISIONLINE EXTRA RELAY BOARD",
       "category_id": "id-zew1quwomtk34t8n",
       "unit": "adet",
-      "quantity": 3,
+      "quantity": 5,
       "critical_level": 2,
       "unit_price": 0,
       "location": "",
       "description": "HW VISIONLINE ELEVATOR RELAY MODULE",
       "created_at": "2026-09-03T08:29:16.169Z",
-      "updated_at": "2026-11-24T12:51:12.716Z",
+      "updated_at": "2026-12-29T11:27:26.483Z",
       "stock_base_quantity": 11
     },
     {
@@ -25048,6 +25048,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:27:16.858Z"
+    },
+    {
+      "id": "id-bnz8u9iymy8mg7bn",
+      "action": "Ürün güncellendi",
+      "product_id": "id-vlebhrf2mtl9kemh",
+      "product_code": "682055007",
+      "product_name": "VISIONLINE EXTRA RELAY BOARD",
+      "before": {
+        "id": "id-vlebhrf2mtl9kemh",
+        "code": "682055007",
+        "name": "VISIONLINE EXTRA RELAY BOARD",
+        "category_id": "id-zew1quwomtk34t8n",
+        "unit": "adet",
+        "quantity": 3,
+        "critical_level": 2,
+        "unit_price": 0,
+        "location": "",
+        "description": "HW VISIONLINE ELEVATOR RELAY MODULE",
+        "created_at": "2026-09-03T08:29:16.169Z",
+        "updated_at": "2026-11-24T12:51:12.716Z",
+        "stock_base_quantity": 11
+      },
+      "after": {
+        "id": "id-vlebhrf2mtl9kemh",
+        "code": "682055007",
+        "name": "VISIONLINE EXTRA RELAY BOARD",
+        "category_id": "id-zew1quwomtk34t8n",
+        "unit": "adet",
+        "quantity": 5,
+        "critical_level": 2,
+        "unit_price": 0,
+        "location": "",
+        "description": "HW VISIONLINE ELEVATOR RELAY MODULE",
+        "created_at": "2026-09-03T08:29:16.169Z",
+        "updated_at": "2026-12-29T11:27:26.483Z",
+        "stock_base_quantity": 11
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:27:26.483Z"
     }
   ],
   "movement_audit": [

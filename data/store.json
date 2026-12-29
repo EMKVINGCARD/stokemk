@@ -2243,13 +2243,13 @@
       "name": "DUAL KABLO ZIGBEE&BLE",
       "category_id": "id-cko1by4cmtk34t8n",
       "unit": "adet",
-      "quantity": 47,
+      "quantity": 40,
       "critical_level": 20,
       "unit_price": 0,
       "location": "",
       "description": "CABLE ASSY, DOUBLE ENDNODE FOR SIGNATURE",
       "created_at": "2026-09-03T08:29:16.165Z",
-      "updated_at": "2026-09-09T08:31:13.275Z",
+      "updated_at": "2026-12-29T11:22:53.387Z",
       "stock_base_quantity": 47
     },
     {
@@ -24488,6 +24488,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:21:52.864Z"
+    },
+    {
+      "id": "id-oet8i9afmy8macln",
+      "action": "Ürün güncellendi",
+      "product_id": "id-dax3iuzjmtl9kemd",
+      "product_code": "4826075",
+      "product_name": "DUAL KABLO ZIGBEE&BLE",
+      "before": {
+        "id": "id-dax3iuzjmtl9kemd",
+        "code": "4826075",
+        "name": "DUAL KABLO ZIGBEE&BLE",
+        "category_id": "id-cko1by4cmtk34t8n",
+        "unit": "adet",
+        "quantity": 47,
+        "critical_level": 20,
+        "unit_price": 0,
+        "location": "",
+        "description": "CABLE ASSY, DOUBLE ENDNODE FOR SIGNATURE",
+        "created_at": "2026-09-03T08:29:16.165Z",
+        "updated_at": "2026-09-09T08:31:13.275Z",
+        "stock_base_quantity": 47
+      },
+      "after": {
+        "id": "id-dax3iuzjmtl9kemd",
+        "code": "4826075",
+        "name": "DUAL KABLO ZIGBEE&BLE",
+        "category_id": "id-cko1by4cmtk34t8n",
+        "unit": "adet",
+        "quantity": 40,
+        "critical_level": 20,
+        "unit_price": 0,
+        "location": "",
+        "description": "CABLE ASSY, DOUBLE ENDNODE FOR SIGNATURE",
+        "created_at": "2026-09-03T08:29:16.165Z",
+        "updated_at": "2026-12-29T11:22:53.387Z",
+        "stock_base_quantity": 47
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:22:53.387Z"
     }
   ],
   "movement_audit": [

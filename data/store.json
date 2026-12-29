@@ -3848,13 +3848,13 @@
       "name": "CLASSIC SATIN CHROME SHIP İÇ AYNA",
       "category_id": "id-p32v71yhmtk34t8o",
       "unit": "adet",
-      "quantity": 9,
+      "quantity": 7,
       "critical_level": 2,
       "unit_price": 0,
       "location": "",
       "description": "ESC CLASSIC IN PLAIN DB SATCHROME TT/CAP(P) US SHIP",
       "created_at": "2026-09-03T08:29:16.169Z",
-      "updated_at": "2026-09-08T08:00:20.592Z",
+      "updated_at": "2026-12-29T11:30:21.381Z",
       "stock_base_quantity": 9
     },
     {
@@ -25328,6 +25328,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:30:08.813Z"
+    },
+    {
+      "id": "id-ctsqcxdnmy8mjy9x",
+      "action": "Ürün güncellendi",
+      "product_id": "id-di8uwyd3mtl9kemh",
+      "product_code": "482173151FAG",
+      "product_name": "CLASSIC SATIN CHROME SHIP İÇ AYNA",
+      "before": {
+        "id": "id-di8uwyd3mtl9kemh",
+        "code": "482173151FAG",
+        "name": "CLASSIC SATIN CHROME SHIP İÇ AYNA",
+        "category_id": "id-p32v71yhmtk34t8o",
+        "unit": "adet",
+        "quantity": 9,
+        "critical_level": 2,
+        "unit_price": 0,
+        "location": "",
+        "description": "ESC CLASSIC IN PLAIN DB SATCHROME TT/CAP(P) US SHIP",
+        "created_at": "2026-09-03T08:29:16.169Z",
+        "updated_at": "2026-09-08T08:00:20.592Z",
+        "stock_base_quantity": 9
+      },
+      "after": {
+        "id": "id-di8uwyd3mtl9kemh",
+        "code": "482173151FAG",
+        "name": "CLASSIC SATIN CHROME SHIP İÇ AYNA",
+        "category_id": "id-p32v71yhmtk34t8o",
+        "unit": "adet",
+        "quantity": 7,
+        "critical_level": 2,
+        "unit_price": 0,
+        "location": "",
+        "description": "ESC CLASSIC IN PLAIN DB SATCHROME TT/CAP(P) US SHIP",
+        "created_at": "2026-09-03T08:29:16.169Z",
+        "updated_at": "2026-12-29T11:30:21.381Z",
+        "stock_base_quantity": 9
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:30:21.381Z"
     }
   ],
   "movement_audit": [

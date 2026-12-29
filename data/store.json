@@ -9066,6 +9066,20 @@
       "description": "",
       "created_at": "2026-12-29T11:19:28.081Z",
       "updated_at": "2026-12-29T11:19:28.081Z"
+    },
+    {
+      "id": "id-s60qya72my8m6jml",
+      "code": "ELA",
+      "name": "ELA QUALITY BASKILI KARTLAR",
+      "category_id": "id-fzyrvbu6mtk34t8m",
+      "unit": "adet",
+      "quantity": 5000,
+      "critical_level": 0,
+      "unit_price": 0,
+      "location": "",
+      "description": "",
+      "created_at": "2026-12-29T11:19:55.869Z",
+      "updated_at": "2026-12-29T11:19:55.869Z"
     }
   ],
   "movements": [
@@ -24209,6 +24223,31 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:19:28.081Z"
+    },
+    {
+      "id": "id-fbicazj9my8m6jml",
+      "action": "Ürün eklendi",
+      "product_id": "id-s60qya72my8m6jml",
+      "product_code": "ELA",
+      "product_name": "ELA QUALITY BASKILI KARTLAR",
+      "before": null,
+      "after": {
+        "id": "id-s60qya72my8m6jml",
+        "code": "ELA",
+        "name": "ELA QUALITY BASKILI KARTLAR",
+        "category_id": "id-fzyrvbu6mtk34t8m",
+        "unit": "adet",
+        "quantity": 5000,
+        "critical_level": 0,
+        "unit_price": 0,
+        "location": "",
+        "description": "",
+        "created_at": "2026-12-29T11:19:55.869Z",
+        "updated_at": "2026-12-29T11:19:55.869Z"
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:19:55.869Z"
     }
   ],
   "movement_audit": [

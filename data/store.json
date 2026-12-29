@@ -1523,13 +1523,13 @@
       "name": "RFID WRISTBAND GUEST KIRMIZI",
       "category_id": "id-fzyrvbu6mtk34t8m",
       "unit": "adet",
-      "quantity": 8,
+      "quantity": 9,
       "critical_level": 5,
       "unit_price": 0,
       "location": "",
       "description": "RFID WRISTBAND MIFARE UL EV1 RED",
       "created_at": "2026-09-03T08:29:16.163Z",
-      "updated_at": "2026-09-08T06:27:18.639Z",
+      "updated_at": "2026-12-29T11:08:55.550Z",
       "stock_base_quantity": 8
     },
     {
@@ -23560,6 +23560,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:08:50.990Z"
+    },
+    {
+      "id": "id-c2snvthimy8lse4e",
+      "action": "Ürün güncellendi",
+      "product_id": "id-873u2jdhmtl9kemb",
+      "product_code": "4828161G",
+      "product_name": "RFID WRISTBAND GUEST KIRMIZI",
+      "before": {
+        "id": "id-873u2jdhmtl9kemb",
+        "code": "4828161G",
+        "name": "RFID WRISTBAND GUEST KIRMIZI",
+        "category_id": "id-fzyrvbu6mtk34t8m",
+        "unit": "adet",
+        "quantity": 8,
+        "critical_level": 5,
+        "unit_price": 0,
+        "location": "",
+        "description": "RFID WRISTBAND MIFARE UL EV1 RED",
+        "created_at": "2026-09-03T08:29:16.163Z",
+        "updated_at": "2026-09-08T06:27:18.639Z",
+        "stock_base_quantity": 8
+      },
+      "after": {
+        "id": "id-873u2jdhmtl9kemb",
+        "code": "4828161G",
+        "name": "RFID WRISTBAND GUEST KIRMIZI",
+        "category_id": "id-fzyrvbu6mtk34t8m",
+        "unit": "adet",
+        "quantity": 9,
+        "critical_level": 5,
+        "unit_price": 0,
+        "location": "",
+        "description": "RFID WRISTBAND MIFARE UL EV1 RED",
+        "created_at": "2026-09-03T08:29:16.163Z",
+        "updated_at": "2026-12-29T11:08:55.550Z",
+        "stock_base_quantity": 8
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:08:55.550Z"
     }
   ],
   "movement_audit": [

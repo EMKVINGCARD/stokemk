@@ -3743,13 +3743,13 @@
       "name": "RS-485 GW",
       "category_id": "id-cri4rxfumtk34t8o",
       "unit": "adet",
-      "quantity": 34,
+      "quantity": 38,
       "critical_level": 5,
       "unit_price": 0,
       "location": "",
       "description": "RS485 Gateway V2",
       "created_at": "2026-09-03T08:29:16.169Z",
-      "updated_at": "2026-09-15T08:05:29.445Z",
+      "updated_at": "2026-12-29T11:28:51.294Z",
       "stock_base_quantity": 35
     },
     {
@@ -25128,6 +25128,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:28:36.742Z"
+    },
+    {
+      "id": "id-eu4hr7kymy8mi0ri",
+      "action": "Ürün güncellendi",
+      "product_id": "id-xsdcp52jmtl9kemh",
+      "product_code": "684040035",
+      "product_name": "RS-485 GW",
+      "before": {
+        "id": "id-xsdcp52jmtl9kemh",
+        "code": "684040035",
+        "name": "RS-485 GW",
+        "category_id": "id-cri4rxfumtk34t8o",
+        "unit": "adet",
+        "quantity": 34,
+        "critical_level": 5,
+        "unit_price": 0,
+        "location": "",
+        "description": "RS485 Gateway V2",
+        "created_at": "2026-09-03T08:29:16.169Z",
+        "updated_at": "2026-09-15T08:05:29.445Z",
+        "stock_base_quantity": 35
+      },
+      "after": {
+        "id": "id-xsdcp52jmtl9kemh",
+        "code": "684040035",
+        "name": "RS-485 GW",
+        "category_id": "id-cri4rxfumtk34t8o",
+        "unit": "adet",
+        "quantity": 38,
+        "critical_level": 5,
+        "unit_price": 0,
+        "location": "",
+        "description": "RS485 Gateway V2",
+        "created_at": "2026-09-03T08:29:16.169Z",
+        "updated_at": "2026-12-29T11:28:51.294Z",
+        "stock_base_quantity": 35
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:28:51.294Z"
     }
   ],
   "movement_audit": [

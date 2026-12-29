@@ -8688,21 +8688,6 @@
       "stock_base_quantity": 1
     },
     {
-      "id": "id-zfpyul39mtl9keon",
-      "code": "YOK",
-      "name": "ALLURE GRAND BEYAZ DIŞ PANEL/BEYAZ İÇ PANEL",
-      "category_id": "id-1y2ody6umtl7q19i",
-      "unit": "adet",
-      "quantity": 1,
-      "critical_level": 0,
-      "unit_price": 0,
-      "location": "",
-      "description": "",
-      "created_at": "2026-09-03T08:29:16.247Z",
-      "updated_at": "2026-09-03T09:17:30.503Z",
-      "stock_base_quantity": 1
-    },
-    {
       "id": "id-cwhpwxc3mtl9keop",
       "code": "YOK",
       "name": "ESSENCE V2 SATIN CHROME WING KOL LH ANSI28 DB GÖMME",
@@ -23800,6 +23785,32 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:12:29.077Z"
+    },
+    {
+      "id": "id-8c1osgs2my8lyutb",
+      "action": "Ürün silindi",
+      "product_id": "id-zfpyul39mtl9keon",
+      "product_code": "YOK",
+      "product_name": "ALLURE GRAND BEYAZ DIŞ PANEL/BEYAZ İÇ PANEL",
+      "before": {
+        "id": "id-zfpyul39mtl9keon",
+        "code": "YOK",
+        "name": "ALLURE GRAND BEYAZ DIŞ PANEL/BEYAZ İÇ PANEL",
+        "category_id": "id-1y2ody6umtl7q19i",
+        "unit": "adet",
+        "quantity": 1,
+        "critical_level": 0,
+        "unit_price": 0,
+        "location": "",
+        "description": "",
+        "created_at": "2026-09-03T08:29:16.247Z",
+        "updated_at": "2026-09-03T09:17:30.503Z",
+        "stock_base_quantity": 1
+      },
+      "after": null,
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:13:57.119Z"
     }
   ],
   "movement_audit": [

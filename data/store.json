@@ -4073,13 +4073,13 @@
       "name": "9V PİL KASETİ",
       "category_id": "id-g0rn6savmtk34t8o",
       "unit": "adet",
-      "quantity": 332,
+      "quantity": 280,
       "critical_level": 0,
       "unit_price": 0,
       "location": "",
       "description": "EOL",
       "created_at": "2026-09-03T08:29:16.174Z",
-      "updated_at": "2026-09-08T09:04:52.172Z",
+      "updated_at": "2026-12-29T11:31:43.325Z",
       "stock_base_quantity": 332
     },
     {
@@ -25528,6 +25528,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:31:34.298Z"
+    },
+    {
+      "id": "id-dpre80m4my8mlpi5",
+      "action": "Ürün güncellendi",
+      "product_id": "id-aqloyxbxmtl9kemm",
+      "product_code": "EOL",
+      "product_name": "9V PİL KASETİ",
+      "before": {
+        "id": "id-aqloyxbxmtl9kemm",
+        "code": "EOL",
+        "name": "9V PİL KASETİ",
+        "category_id": "id-g0rn6savmtk34t8o",
+        "unit": "adet",
+        "quantity": 332,
+        "critical_level": 0,
+        "unit_price": 0,
+        "location": "",
+        "description": "EOL",
+        "created_at": "2026-09-03T08:29:16.174Z",
+        "updated_at": "2026-09-08T09:04:52.172Z",
+        "stock_base_quantity": 332
+      },
+      "after": {
+        "id": "id-aqloyxbxmtl9kemm",
+        "code": "EOL",
+        "name": "9V PİL KASETİ",
+        "category_id": "id-g0rn6savmtk34t8o",
+        "unit": "adet",
+        "quantity": 280,
+        "critical_level": 0,
+        "unit_price": 0,
+        "location": "",
+        "description": "EOL",
+        "created_at": "2026-09-03T08:29:16.174Z",
+        "updated_at": "2026-12-29T11:31:43.325Z",
+        "stock_base_quantity": 332
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:31:43.325Z"
     }
   ],
   "movement_audit": [

@@ -9052,6 +9052,20 @@
       "description": "",
       "created_at": "2026-12-29T11:14:20.406Z",
       "updated_at": "2026-12-29T11:14:20.406Z"
+    },
+    {
+      "id": "id-9frf4u4lmy8m5y6p",
+      "code": "EOLL",
+      "name": "MANYETİK DÜZ BEYAZ OKLU LAMPA KARTTA YAPILDI",
+      "category_id": "id-fzyrvbu6mtk34t8m",
+      "unit": "adet",
+      "quantity": 325,
+      "critical_level": 0,
+      "unit_price": 0,
+      "location": "",
+      "description": "",
+      "created_at": "2026-12-29T11:19:28.081Z",
+      "updated_at": "2026-12-29T11:19:28.081Z"
     }
   ],
   "movements": [
@@ -24170,6 +24184,31 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:18:26.113Z"
+    },
+    {
+      "id": "id-i6v7h1kymy8m5y6p",
+      "action": "Ürün eklendi",
+      "product_id": "id-9frf4u4lmy8m5y6p",
+      "product_code": "EOLL",
+      "product_name": "MANYETİK DÜZ BEYAZ OKLU LAMPA KARTTA YAPILDI",
+      "before": null,
+      "after": {
+        "id": "id-9frf4u4lmy8m5y6p",
+        "code": "EOLL",
+        "name": "MANYETİK DÜZ BEYAZ OKLU LAMPA KARTTA YAPILDI",
+        "category_id": "id-fzyrvbu6mtk34t8m",
+        "unit": "adet",
+        "quantity": 325,
+        "critical_level": 0,
+        "unit_price": 0,
+        "location": "",
+        "description": "",
+        "created_at": "2026-12-29T11:19:28.081Z",
+        "updated_at": "2026-12-29T11:19:28.081Z"
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:19:28.081Z"
     }
   ],
   "movement_audit": [

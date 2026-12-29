@@ -4133,13 +4133,13 @@
       "name": "CLASSIC UZUN TİP PİL KAPAĞI",
       "category_id": "id-lhu1c58ymtk34t8o",
       "unit": "adet",
-      "quantity": 76,
+      "quantity": 77,
       "critical_level": 10,
       "unit_price": 0,
       "location": "",
       "description": "CLASSIC BATTERY LID, BLACK, LARGE, ASSY",
       "created_at": "2026-09-03T08:29:16.174Z",
-      "updated_at": "2026-11-27T13:27:10.584Z",
+      "updated_at": "2026-12-29T11:35:44.680Z",
       "stock_base_quantity": 98
     },
     {
@@ -25568,6 +25568,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:31:43.325Z"
+    },
+    {
+      "id": "id-7q5h01q2my8mqvqg",
+      "action": "Ürün güncellendi",
+      "product_id": "id-euy5dyz3mtl9kemm",
+      "product_code": "4822036",
+      "product_name": "CLASSIC UZUN TİP PİL KAPAĞI",
+      "before": {
+        "id": "id-euy5dyz3mtl9kemm",
+        "code": "4822036",
+        "name": "CLASSIC UZUN TİP PİL KAPAĞI",
+        "category_id": "id-lhu1c58ymtk34t8o",
+        "unit": "adet",
+        "quantity": 76,
+        "critical_level": 10,
+        "unit_price": 0,
+        "location": "",
+        "description": "CLASSIC BATTERY LID, BLACK, LARGE, ASSY",
+        "created_at": "2026-09-03T08:29:16.174Z",
+        "updated_at": "2026-11-27T13:27:10.584Z",
+        "stock_base_quantity": 98
+      },
+      "after": {
+        "id": "id-euy5dyz3mtl9kemm",
+        "code": "4822036",
+        "name": "CLASSIC UZUN TİP PİL KAPAĞI",
+        "category_id": "id-lhu1c58ymtk34t8o",
+        "unit": "adet",
+        "quantity": 77,
+        "critical_level": 10,
+        "unit_price": 0,
+        "location": "",
+        "description": "CLASSIC BATTERY LID, BLACK, LARGE, ASSY",
+        "created_at": "2026-09-03T08:29:16.174Z",
+        "updated_at": "2026-12-29T11:35:44.680Z",
+        "stock_base_quantity": 98
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:35:44.680Z"
     }
   ],
   "movement_audit": [

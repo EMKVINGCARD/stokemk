@@ -2558,13 +2558,13 @@
       "name": "RFID KİLİT PROGRAMLAMA USB TARAFI",
       "category_id": "id-fmh7hoscmtk34t8n",
       "unit": "adet",
-      "quantity": 1,
+      "quantity": 2,
       "critical_level": 0,
       "unit_price": 0,
       "location": "",
       "description": "CABLE RJ12 TO USB ADAPTER (FOR 3G/4G)",
       "created_at": "2026-09-03T08:29:16.167Z",
-      "updated_at": "2026-09-08T07:49:00.666Z",
+      "updated_at": "2026-12-29T11:24:22.731Z",
       "stock_base_quantity": 1
     },
     {
@@ -24608,6 +24608,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:24:00.979Z"
+    },
+    {
+      "id": "id-3n8xqj2tmy8mc9jf",
+      "action": "Ürün güncellendi",
+      "product_id": "id-1ey0prynmtl9kemf",
+      "product_code": "686001061",
+      "product_name": "RFID KİLİT PROGRAMLAMA USB TARAFI",
+      "before": {
+        "id": "id-1ey0prynmtl9kemf",
+        "code": "686001061",
+        "name": "RFID KİLİT PROGRAMLAMA USB TARAFI",
+        "category_id": "id-fmh7hoscmtk34t8n",
+        "unit": "adet",
+        "quantity": 1,
+        "critical_level": 0,
+        "unit_price": 0,
+        "location": "",
+        "description": "CABLE RJ12 TO USB ADAPTER (FOR 3G/4G)",
+        "created_at": "2026-09-03T08:29:16.167Z",
+        "updated_at": "2026-09-08T07:49:00.666Z",
+        "stock_base_quantity": 1
+      },
+      "after": {
+        "id": "id-1ey0prynmtl9kemf",
+        "code": "686001061",
+        "name": "RFID KİLİT PROGRAMLAMA USB TARAFI",
+        "category_id": "id-fmh7hoscmtk34t8n",
+        "unit": "adet",
+        "quantity": 2,
+        "critical_level": 0,
+        "unit_price": 0,
+        "location": "",
+        "description": "CABLE RJ12 TO USB ADAPTER (FOR 3G/4G)",
+        "created_at": "2026-09-03T08:29:16.167Z",
+        "updated_at": "2026-12-29T11:24:22.731Z",
+        "stock_base_quantity": 1
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:24:22.731Z"
     }
   ],
   "movement_audit": [

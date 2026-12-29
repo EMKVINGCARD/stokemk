@@ -3698,13 +3698,13 @@
       "name": "VISION MANYETIK MOC",
       "category_id": "id-zew1quwomtk34t8n",
       "unit": "adet",
-      "quantity": 6,
+      "quantity": 8,
       "critical_level": 0,
       "unit_price": 0,
       "location": "",
       "description": "MULTI OUTPUT CONTROLLER (MOC) 4.5V SATCHROME MAG",
       "created_at": "2026-09-03T08:29:16.169Z",
-      "updated_at": "2026-09-08T09:02:57.759Z",
+      "updated_at": "2026-12-29T11:27:16.858Z",
       "stock_base_quantity": 6
     },
     {
@@ -25008,6 +25008,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:27:08.242Z"
+    },
+    {
+      "id": "id-t2sie4v4my8mfzwa",
+      "action": "Ürün güncellendi",
+      "product_id": "id-q1kjtgsdmtl9kemh",
+      "product_code": "481629551O",
+      "product_name": "VISION MANYETIK MOC",
+      "before": {
+        "id": "id-q1kjtgsdmtl9kemh",
+        "code": "481629551O",
+        "name": "VISION MANYETIK MOC",
+        "category_id": "id-zew1quwomtk34t8n",
+        "unit": "adet",
+        "quantity": 6,
+        "critical_level": 0,
+        "unit_price": 0,
+        "location": "",
+        "description": "MULTI OUTPUT CONTROLLER (MOC) 4.5V SATCHROME MAG",
+        "created_at": "2026-09-03T08:29:16.169Z",
+        "updated_at": "2026-09-08T09:02:57.759Z",
+        "stock_base_quantity": 6
+      },
+      "after": {
+        "id": "id-q1kjtgsdmtl9kemh",
+        "code": "481629551O",
+        "name": "VISION MANYETIK MOC",
+        "category_id": "id-zew1quwomtk34t8n",
+        "unit": "adet",
+        "quantity": 8,
+        "critical_level": 0,
+        "unit_price": 0,
+        "location": "",
+        "description": "MULTI OUTPUT CONTROLLER (MOC) 4.5V SATCHROME MAG",
+        "created_at": "2026-09-03T08:29:16.169Z",
+        "updated_at": "2026-12-29T11:27:16.858Z",
+        "stock_base_quantity": 6
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:27:16.858Z"
     }
   ],
   "movement_audit": [

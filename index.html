@@ -86,7 +86,7 @@
     </div>
     <div class="card p-8 shadow-xl">
       <h2 class="text-xl font-semibold mb-1">GitHub Bağlantısı</h2>
-      <p class="text-sm text-slate-500 mb-6">Verileriniz reponuzdaki <span class="mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">data/store.json</span> dosyasında saklanır.</p>
+      <p class="text-sm text-slate-500 mb-6">Verileriniz reponuzdaki <span class="mono text-xs bg-slate-100 px-1.5 py-0.5 rounded">store.json</span> dosyasında saklanır.</p>
       <form onsubmit="connectGithub(event)" class="space-y-4">
         <div><label class="text-sm font-medium">Repo Sahibi (owner) *</label><input required class="input mt-1 mono" id="wOwner" placeholder="kullaniciadi" autocomplete="off" /></div>
         <div><label class="text-sm font-medium">Repo Adı *</label><input required class="input mt-1 mono" id="wRepo" placeholder="vincard-stok" autocomplete="off" /></div>
@@ -153,7 +153,7 @@
 const GH_CONFIG_KEY = "vincard_gh_config";
 const GH_TOKEN_KEY = "vincard_gh_token";
 const LEGACY_LS_KEY = "vincard_stok_v1";
-const STORE_PATH = "data/store.json";
+const STORE_PATH = "store.json";
 const REFRESH_INTERVAL_MS = 30000;
 const RATE_LIMIT_WARN_THRESHOLD = 500;
 const PAGE_SIZE = 100;
@@ -288,12 +288,17 @@ async function ghGetStore(){
   const data = await res.json();
   const b64 = (data.content||"").replace(/\n/g,"");
   const content = decodeURIComponent(escape(atob(b64)));
-  return { content: JSON.parse(content), sha: data.sha };
+  try {
+    return { content: JSON.parse(content), sha: data.sha };
+  } catch(parseErr) {
+    // Yarim/bozuk dosya durumunda bos veriyle devam etme; acik hatayi firlat ki kullanici gorebilsin
+    throw new Error("store.json bozuk veya yarim okundu (" + parseErr.message + "). Dosyanin GitHub'da store.json olarak eksiksiz durdugundan emin olun.");
+  }
 }
 async function ghPutStore(stateObj, sha){
   const url = `https://api.github.com/repos/${ghConfig.owner}/${ghConfig.repo}/contents/${STORE_PATH}`;
   const cleaned = JSON.parse(JSON.stringify(stateObj));
-  const content = btoa(unescape(encodeURIComponent(JSON.stringify(cleaned, null, 2))));
+  const content = btoa(unescape(encodeURIComponent(JSON.stringify(cleaned))));
   const u = currentUser();
   const body = {
     message: `chore(store): update by ${(u && (u.username||u.name)) || "app"} @ ${nowISO()}`,
@@ -376,7 +381,8 @@ async function pullState(silent){
 async function pushState(){
   setSyncStatus("saving");
   let attempts = 0;
-  while(attempts < 3){
+  const MAX_ATTEMPTS = 6;
+  while(attempts < MAX_ATTEMPTS){
     try{
       const newSha = await ghPutStore(state, currentSHA);
       currentSHA = newSha;
@@ -385,6 +391,7 @@ async function pushState(){
     } catch(e){
       if(e.conflict){
         attempts++;
+        await new Promise(r => setTimeout(r, attempts * 700));
         try {
           const remote = await ghGetStore();
           if(remote.notFound){ currentSHA = null; continue; }
@@ -401,7 +408,7 @@ async function pushState(){
     }
   }
   setSyncStatus("error");
-  throw new Error("Çakışma çözülemedi (3 deneme başarısız). Sayfayı yenileyip tekrar deneyin.");
+  throw new Error("Çakışma çözülemedi (" + MAX_ATTEMPTS + " deneme başarısız). Başka bir sekme/cihazda uygulama açıksa kapatıp sayfayı yenileyin.");
 }
 function save(){
   saveQueue = saveQueue.then(() => pushState().catch(err => {

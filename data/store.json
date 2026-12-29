@@ -1838,13 +1838,13 @@
       "name": "ALLURE  İÇ PANEL BEYAZ",
       "category_id": "id-90e6qm0jmtk34t8n",
       "unit": "adet",
-      "quantity": 7,
+      "quantity": 10,
       "critical_level": 5,
       "unit_price": 0,
       "location": "",
       "description": "ALLURE WIRED ROOM PANEL, COMPL - BLACK",
       "created_at": "2026-09-03T08:29:16.164Z",
-      "updated_at": "2026-09-08T06:37:55.694Z",
+      "updated_at": "2026-12-29T11:15:02.709Z",
       "stock_base_quantity": 7
     },
     {
@@ -23890,6 +23890,46 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:14:38.045Z"
+    },
+    {
+      "id": "id-5qi1bidumy8m09f9",
+      "action": "Ürün güncellendi",
+      "product_id": "id-5uda0oy0mtl9kemc",
+      "product_code": "4825523-000010",
+      "product_name": "ALLURE  İÇ PANEL BEYAZ",
+      "before": {
+        "id": "id-5uda0oy0mtl9kemc",
+        "code": "4825523-000010",
+        "name": "ALLURE  İÇ PANEL BEYAZ",
+        "category_id": "id-90e6qm0jmtk34t8n",
+        "unit": "adet",
+        "quantity": 7,
+        "critical_level": 5,
+        "unit_price": 0,
+        "location": "",
+        "description": "ALLURE WIRED ROOM PANEL, COMPL - BLACK",
+        "created_at": "2026-09-03T08:29:16.164Z",
+        "updated_at": "2026-09-08T06:37:55.694Z",
+        "stock_base_quantity": 7
+      },
+      "after": {
+        "id": "id-5uda0oy0mtl9kemc",
+        "code": "4825523-000010",
+        "name": "ALLURE  İÇ PANEL BEYAZ",
+        "category_id": "id-90e6qm0jmtk34t8n",
+        "unit": "adet",
+        "quantity": 10,
+        "critical_level": 5,
+        "unit_price": 0,
+        "location": "",
+        "description": "ALLURE WIRED ROOM PANEL, COMPL - BLACK",
+        "created_at": "2026-09-03T08:29:16.164Z",
+        "updated_at": "2026-12-29T11:15:02.709Z",
+        "stock_base_quantity": 7
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:15:02.709Z"
     }
   ],
   "movement_audit": [

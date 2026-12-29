@@ -9038,6 +9038,20 @@
       "description": "",
       "created_at": "2026-12-11T07:29:17.316Z",
       "updated_at": "2026-12-11T07:29:17.316Z"
+    },
+    {
+      "id": "id-28em5hx0my8lzcs6",
+      "code": "YOKY",
+      "name": "ALLURE GRAND BEYAZ DIŞ PANEL 101 ODA NUMARALI",
+      "category_id": "id-90e6qm0jmtk34t8n",
+      "unit": "adet",
+      "quantity": 1,
+      "critical_level": 0,
+      "unit_price": 0,
+      "location": "",
+      "description": "",
+      "created_at": "2026-12-29T11:14:20.406Z",
+      "updated_at": "2026-12-29T11:14:20.406Z"
     }
   ],
   "movements": [
@@ -23811,6 +23825,31 @@
       "user_id": "id-tejy3dmpmtk2yr8i",
       "user_name": "CAN EKEYILMAZ",
       "created_at": "2026-12-29T11:13:57.119Z"
+    },
+    {
+      "id": "id-oo5fcoflmy8lzcs7",
+      "action": "Ürün eklendi",
+      "product_id": "id-28em5hx0my8lzcs6",
+      "product_code": "YOKY",
+      "product_name": "ALLURE GRAND BEYAZ DIŞ PANEL 101 ODA NUMARALI",
+      "before": null,
+      "after": {
+        "id": "id-28em5hx0my8lzcs6",
+        "code": "YOKY",
+        "name": "ALLURE GRAND BEYAZ DIŞ PANEL 101 ODA NUMARALI",
+        "category_id": "id-90e6qm0jmtk34t8n",
+        "unit": "adet",
+        "quantity": 1,
+        "critical_level": 0,
+        "unit_price": 0,
+        "location": "",
+        "description": "",
+        "created_at": "2026-12-29T11:14:20.406Z",
+        "updated_at": "2026-12-29T11:14:20.406Z"
+      },
+      "user_id": "id-tejy3dmpmtk2yr8i",
+      "user_name": "CAN EKEYILMAZ",
+      "created_at": "2026-12-29T11:14:20.407Z"
     }
   ],
   "movement_audit": [
